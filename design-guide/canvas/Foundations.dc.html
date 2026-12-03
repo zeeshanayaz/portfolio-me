@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Foundations — tokens and components</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0A0A0A}a:hover{color:#404040}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1640px; box-sizing: border-box; padding: 72px 80px; font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; display: flex; flex-direction: column; gap: 56px">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid #EDEDED; padding-bottom: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Design foundations</span>
+<h1 style="margin: 0; font-size: 64px; line-height: 1; letter-spacing: -0.04em; font-weight: 700">Monochrome, minimal, modern.</h1>
+</div>
+<p style="margin: 0; max-width: 380px; font-size: 15px; line-height: 1.6; color: #525252">Black on white, thin hairlines, one typeface. Accent is ink itself; the only colour is the green “available” dot. Every token has a dark-mode pair.</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px">
+<!-- Colours -->
+<section style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Colour — light</h2>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E5E5E5"></div><span style="font-size: 13px; font-weight: 600">background</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#FFFFFF</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #F5F5F5"></div><span style="font-size: 13px; font-weight: 600">surface</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#F5F5F5</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #EAEAEA"></div><span style="font-size: 13px; font-weight: 600">border</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#EAEAEA</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #0A0A0A"></div><span style="font-size: 13px; font-weight: 600">foreground</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#0A0A0A</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #525252"></div><span style="font-size: 13px; font-weight: 600">muted</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#525252 · 7.8:1</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #6B6B6B"></div><span style="font-size: 13px; font-weight: 600">subtle</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#6B6B6B · 5.3:1</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #262626"></div><span style="font-size: 13px; font-weight: 600">primary-hover</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#262626</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 72px; border-radius: 12px; background: #16A34A"></div><span style="font-size: 13px; font-weight: 600">status</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #525252">#16A34A</span></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Colour — dark</h2>
+<div style="background: #0A0A0A; border-radius: 16px; padding: 20px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #0A0A0A; border: 1px solid #333333"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">background</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#0A0A0A</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #171717"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">surface</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#171717</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #262626"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">border</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#262626</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #FAFAFA"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">foreground</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#FAFAFA</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #A3A3A3"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">muted</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#A3A3A3 · 8.1:1</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #8F8F8F"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">subtle</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#8F8F8F · 6.2:1</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #E5E5E5"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">primary-hover</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#E5E5E5</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 52px; border-radius: 10px; background: #22C55E"></div><span style="font-size: 13px; font-weight: 600; color: #FAFAFA">status</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">#22C55E</span></div>
+</div>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px">
+<!-- Type -->
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Type — Geist &amp; Geist Mono</h2>
+<div style="display: flex; align-items: baseline; gap: 24px; border-bottom: 1px solid #F0F0F0; padding-bottom: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">Display · 104/0.95</span><span style="font-size: 72px; font-weight: 700; letter-spacing: -0.045em; line-height: 0.95">Developer.</span></div>
+<div style="display: flex; align-items: baseline; gap: 24px; border-bottom: 1px solid #F0F0F0; padding-bottom: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">H1 · 64 bold</span><span style="font-size: 52px; font-weight: 700; letter-spacing: -0.04em; line-height: 1">Selected Work</span></div>
+<div style="display: flex; align-items: baseline; gap: 24px; border-bottom: 1px solid #F0F0F0; padding-bottom: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">H2 · 56 bold</span><span style="font-size: 40px; font-weight: 700; letter-spacing: -0.035em">Featured projects</span></div>
+<div style="display: flex; align-items: baseline; gap: 24px; border-bottom: 1px solid #F0F0F0; padding-bottom: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">H3 · 22 semibold</span><span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Mobile Apps</span></div>
+<div style="display: flex; align-items: baseline; gap: 24px; border-bottom: 1px solid #F0F0F0; padding-bottom: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">Body L · 18/1.6</span><span style="font-size: 18px; line-height: 1.6; color: #525252">Building scalable mobile, web and AI products.</span></div>
+<div style="display: flex; align-items: baseline; gap: 24px; border-bottom: 1px solid #F0F0F0; padding-bottom: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">Body · 15/1.6</span><span style="font-size: 15px; line-height: 1.6; color: #525252">A fitness companion that helps people build healthy habits.</span></div>
+<div style="display: flex; align-items: baseline; gap: 24px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B; width: 130px; flex-shrink: 0">Eyebrow · mono 12</span><span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Selected work</span></div>
+</section>
+
+<!-- Components -->
+<section style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Components</h2>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">Buttons · 48 px tall, radius 10</span>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center">
+<a href="#" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #0A0A0A; color: #FFFFFF; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Primary<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="#" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #FFFFFF; color: #0A0A0A; border: 1px solid #0A0A0A; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Secondary<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+<a href="#" style="display: inline-flex; align-items: center; gap: 8px; height: 48px; font-size: 15px; font-weight: 500; color: #0A0A0A; text-decoration: none">Text link<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="#" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #0A0A0A; color: #FFFFFF; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none; outline: 2px solid #0A0A0A; outline-offset: 3px">Focus ring</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">Filter chips · tags · status</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+<button type="button" style="height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #0A0A0A; background: #0A0A0A; color: #FFFFFF; font: 500 14px 'Geist', sans-serif">All <span style="color: #A3A3A3">6</span></button>
+<button type="button" style="height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #DADADA; background: #FFFFFF; color: #262626; font: 500 14px 'Geist', sans-serif">Mobile Apps <span style="color: #6B6B6B">3</span></button>
+<button type="button" style="height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #DADADA; background: #FFFFFF; color: #262626; font: 500 14px 'Geist', sans-serif">AI <span style="color: #6B6B6B">2</span></button>
+<span style="font-family: 'Geist Mono', monospace; font-size: 11px; color: #404040; background: #F5F5F5; border-radius: 6px; padding: 4px 8px">Kotlin</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 11px; color: #404040; background: #F5F5F5; border-radius: 6px; padding: 4px 8px">Next.js</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: #262626; border: 1px solid #E5E5E5; border-radius: 999px; padding: 5px 12px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #16A34A"></span>Available</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">Input · underline style from the sample</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #404040">Your name *<input type="text" placeholder="Jane Doe" style="height: 44px; border: 0; border-bottom: 1px solid #D4D4D4; font: 400 15px 'Geist', sans-serif; padding: 0; outline: none; background: transparent"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #404040">Your email *<input type="email" placeholder="you@company.com" style="height: 44px; border: 0; border-bottom: 2px solid #0A0A0A; font: 400 15px 'Geist', sans-serif; padding: 0; outline: none; background: transparent"></label>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">Spacing (×4) · radii</span>
+<div style="display: flex; gap: 12px; align-items: flex-end">
+<div style="width: 8px; height: 8px; background: #0A0A0A"></div><div style="width: 16px; height: 16px; background: #0A0A0A"></div><div style="width: 24px; height: 24px; background: #0A0A0A"></div><div style="width: 32px; height: 32px; background: #0A0A0A"></div><div style="width: 48px; height: 48px; background: #0A0A0A"></div><div style="width: 64px; height: 64px; background: #0A0A0A"></div>
+<div style="width: 1px; height: 64px; background: #E5E5E5; margin: 0 12px"></div>
+<div style="width: 64px; height: 64px; border: 1px solid #0A0A0A; border-radius: 6px"></div><div style="width: 64px; height: 64px; border: 1px solid #0A0A0A; border-radius: 10px"></div><div style="width: 64px; height: 64px; border: 1px solid #0A0A0A; border-radius: 18px"></div><div style="width: 64px; height: 64px; border: 1px solid #0A0A0A; border-radius: 999px"></div>
+</div>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">8 · 16 · 24 · 32 · 48 · 64 &nbsp;&nbsp;|&nbsp;&nbsp; tag 6 · button 10 · card 18 · chip full</span>
+</div>
+</section>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1640}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

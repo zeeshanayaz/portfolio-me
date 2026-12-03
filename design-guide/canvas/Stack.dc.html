@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tech stack — Portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0A0A0A}a:hover{color:#404040}
+.btn-dark:hover{background:#262626 !important;color:#FFFFFF !important}
+.lnk:hover{color:#0A0A0A !important}
+.cat{transition:border-color .2s ease}
+.cat:hover{border-color:#BDBDBD !important}
+a:focus-visible,button:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px}
+</style>
+</helmet>
+<div style="font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; min-height: 100vh">
+<dc-import name="Header" active="stack" hint-size="100%,73px"></dc-import>
+<main style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 112px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 18px; max-width: 600px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Technology</span>
+<h1 style="margin: 0; font-size: clamp(48px, 6.4vw, 88px); line-height: 0.95; letter-spacing: -0.045em; font-weight: 700">Tech Stack</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #525252">A modern toolkit for building fast native apps, scalable web platforms and intelligent features.</p>
+</div>
+<div style="flex: 0 1 340px; display: flex; justify-content: center">
+<svg viewBox="0 70 400 380" style="width: 100%; max-width: 340px; display: block" aria-hidden="true">
+<g><polygon points="80,350 200,410 200,440 80,380" fill="#EDEDED"/><polygon points="200,410 320,350 320,380 200,440" fill="#E0E0E0"/><polygon points="200,290 320,350 200,410 80,350" fill="#FFFFFF" stroke="#D4D4D4"/></g>
+<g><polygon points="80,270 200,330 200,360 80,300" fill="#EDEDED"/><polygon points="200,330 320,270 320,300 200,360" fill="#E0E0E0"/><polygon points="200,210 320,270 200,330 80,270" fill="#FAFAFA" stroke="#D4D4D4"/></g>
+<g><polygon points="80,190 200,250 200,280 80,220" fill="#1F1F1F"/><polygon points="200,250 320,190 320,220 200,280" fill="#2A2A2A"/><polygon points="200,130 320,190 200,250 80,190" fill="#525252"/></g>
+<g><polygon points="110,125 200,170 200,215 110,170" fill="#EDEDED"/><polygon points="200,170 290,125 290,170 200,215" fill="#E0E0E0"/><polygon points="200,80 290,125 200,170 110,125" fill="#FFFFFF" stroke="#D4D4D4"/></g>
+</svg>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px">
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="6">
+<section class="cat" style="border: 1px solid #EAEAEA; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<h2 style="margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.01em">{{ g.name }}</h2>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">{{ g.count }}</span>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px">
+<sc-for list="{{ g.items }}" as="it" hint-placeholder-count="4">
+<li style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #262626"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 8px; background: #F4F4F4; font-family: 'Geist Mono', monospace; font-size: 10px; font-weight: 500; color: #404040; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0">{{ it.mono }}</span>{{ it.name }}</li>
+</sc-for>
+</ul>
+</section>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; border-top: 1px solid #EDEDED; padding-top: 32px">
+<p style="margin: 0; font-size: 16px; color: #525252">Curious how these come together? See them in real projects.</p>
+<a href="Work.dc.html" class="btn-dark" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #0A0A0A; color: #FFFFFF; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Browse projects<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</main>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const raw = [
+      { name: 'Mobile', items: ['Kotlin', 'Jetpack Compose', 'Swift', 'SwiftUI', 'Flutter', 'React Native'] },
+      { name: 'Frontend', items: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'] },
+      { name: 'Backend', items: ['Node.js', 'Express', 'Python', 'FastAPI', 'Firebase'] },
+      { name: 'AI & ML', items: ['OpenAI API', 'Claude API', 'LangChain', 'Hugging Face', 'Vector DBs', 'On‑device ML'] },
+      { name: 'Databases', items: ['PostgreSQL', 'MongoDB', 'SQLite', 'Room'] },
+      { name: 'Cloud & DevOps', items: ['AWS', 'Docker', 'Vercel', 'GitHub Actions', 'Fastlane'] }
+    ];
+    const mono = (s) => s.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase() || s.slice(0, 2);
+    return {
+      groups: raw.map((g) => ({
+        name: g.name,
+        count: String(g.items.length).padStart(2, '0'),
+        items: g.items.map((n) => ({ name: n, mono: n.split(' ').length > 1 ? mono(n) : n.slice(0, 2) }))
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

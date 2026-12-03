@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home — Portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0A0A0A}a:hover{color:#404040}
+.btn{transition:transform .2s ease, background-color .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark:hover{background:#262626 !important;color:#FFFFFF !important}
+.btn-line:hover{background:#F5F5F5 !important}
+.lnk{transition:color .2s ease}
+.lnk:hover{color:#0A0A0A !important}
+.card{transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(0,0,0,.28);border-color:#D4D4D4 !important}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: no-preference){.orbit{animation:spin 80s linear infinite}}
+</style>
+</helmet>
+<div style="font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; min-height: 100vh">
+<dc-import name="Header" active="home" hint-size="100%,73px"></dc-import>
+
+<main>
+<!-- HERO -->
+<section aria-labelledby="hero-title" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 28px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Mobile · Web · AI Engineer</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: #262626; border: 1px solid #E5E5E5; border-radius: 999px; padding: 5px 12px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #16A34A"></span>Available for new projects</span>
+</div>
+<h1 id="hero-title" style="margin: 0; font-size: clamp(52px, 7.4vw, 104px); line-height: 0.95; letter-spacing: -0.045em; font-weight: 700">Mobile &amp; Full‑Stack<br>Developer.</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #525252; max-width: 520px">I design and build native mobile apps, web platforms and AI‑powered products, from first sketch to store listing.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="Work.dc.html" class="btn btn-dark" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #0A0A0A; color: #FFFFFF; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Explore my work<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+<a href="Contact.dc.html" class="btn btn-line" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #FFFFFF; color: #0A0A0A; border: 1px solid #0A0A0A; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Contact me<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+<div style="flex: 1 1 360px; display: flex; justify-content: center; min-width: 0">
+<svg viewBox="0 0 480 480" style="width: 100%; max-width: 480px; display: block" aria-hidden="true">
+<defs><radialGradient id="sph" cx="35%" cy="30%" r="75%"><stop offset="0%" stop-color="#8F8F8F"/><stop offset="45%" stop-color="#262626"/><stop offset="100%" stop-color="#050505"/></radialGradient></defs>
+<circle cx="240" cy="240" r="232" fill="none" stroke="#F0F0F0" stroke-width="1"/>
+<g class="orbit" style="transform-origin: 240px 240px">
+<g transform="rotate(-28 240 240)"><ellipse cx="240" cy="240" rx="220" ry="86" fill="none" stroke="#C4C4C4" stroke-width="1"/><circle cx="20" cy="240" r="6" fill="#0A0A0A"/><circle cx="460" cy="240" r="4" fill="#0A0A0A"/></g>
+<g transform="rotate(62 240 240)"><ellipse cx="240" cy="240" rx="210" ry="70" fill="none" stroke="#C4C4C4" stroke-width="1"/><circle cx="240" cy="170" r="4" fill="#0A0A0A"/><circle cx="450" cy="240" r="5" fill="#0A0A0A"/></g>
+<g><circle cx="240" cy="240" r="172" fill="none" stroke="#DADADA" stroke-width="1" stroke-dasharray="3 6"/><circle cx="240" cy="68" r="3" fill="#0A0A0A"/></g>
+</g>
+<ellipse cx="240" cy="338" rx="58" ry="7" fill="#000000" opacity="0.08"/>
+<circle cx="240" cy="240" r="78" fill="url(#sph)"/>
+</svg>
+</div>
+</section>
+
+<!-- STATS -->
+<section aria-label="At a glance" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 24px">
+<div style="display: flex; flex-wrap: wrap; border-top: 1px solid #EDEDED; border-bottom: 1px solid #EDEDED">
+<div style="flex: 1 1 220px; padding: 32px 24px; display: flex; flex-direction: column; gap: 6px; align-items: center"><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.04em">[08]+</span><span style="font-size: 14px; color: #525252">Years building software</span></div>
+<div style="flex: 1 1 220px; padding: 32px 24px; display: flex; flex-direction: column; gap: 6px; align-items: center; border-left: 1px solid #EDEDED"><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.04em">[50]+</span><span style="font-size: 14px; color: #525252">Projects shipped</span></div>
+<div style="flex: 1 1 220px; padding: 32px 24px; display: flex; flex-direction: column; gap: 6px; align-items: center; border-left: 1px solid #EDEDED"><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.04em">[20]+</span><span style="font-size: 14px; color: #525252">Apps live on the stores</span></div>
+<div style="flex: 1 1 220px; padding: 32px 24px; display: flex; flex-direction: column; gap: 6px; align-items: center; border-left: 1px solid #EDEDED"><span style="font-size: 44px; font-weight: 700; letter-spacing: -0.04em">04</span><span style="font-size: 14px; color: #525252">Domains: mobile, web, sites, AI</span></div>
+</div>
+</section>
+
+<!-- DOMAINS -->
+<section aria-labelledby="domains-title" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 48px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">What I build</span>
+<h2 id="domains-title" style="margin: 0; font-size: clamp(36px, 4.4vw, 56px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">Four domains, one craft.</h2>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #525252; max-width: 420px">Mobile is home base. Around it: the web apps, marketing sites and AI features that make a product complete.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<a href="Work.dc.html" class="card" style="display: flex; flex-direction: column; gap: 18px; padding: 28px; border-radius: 18px; background: #0A0A0A; color: #FFFFFF; text-decoration: none; border: 1px solid #0A0A0A; min-height: 300px; box-sizing: border-box">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #1F1F1F; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Mobile Apps</span>
+<span style="font-size: 14px; line-height: 1.6; color: #B5B5B5; flex: 1">Native and cross‑platform apps for iOS and Android, built for performance and polish.</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">Kotlin · Swift · Flutter · React Native</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500">[24] projects<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a>
+<a href="Work.dc.html" class="card" style="display: flex; flex-direction: column; gap: 18px; padding: 28px; border-radius: 18px; background: #FFFFFF; color: #0A0A0A; text-decoration: none; border: 1px solid #EAEAEA; min-height: 300px; box-sizing: border-box">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #F4F4F4; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Web Apps</span>
+<span style="font-size: 14px; line-height: 1.6; color: #525252; flex: 1">Dashboards, admin panels and SaaS products with clean, scalable architecture.</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">Next.js · React · Node.js</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500">[12] projects<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a>
+<a href="Work.dc.html" class="card" style="display: flex; flex-direction: column; gap: 18px; padding: 28px; border-radius: 18px; background: #FFFFFF; color: #0A0A0A; text-decoration: none; border: 1px solid #EAEAEA; min-height: 300px; box-sizing: border-box">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #F4F4F4; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Websites</span>
+<span style="font-size: 14px; line-height: 1.6; color: #525252; flex: 1">Fast, SEO‑ready marketing and company sites that are easy to keep up to date.</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">Next.js · Tailwind · CMS</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500">[10] projects<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a>
+<a href="Work.dc.html" class="card" style="display: flex; flex-direction: column; gap: 18px; padding: 28px; border-radius: 18px; background: #FFFFFF; color: #0A0A0A; text-decoration: none; border: 1px solid #EAEAEA; min-height: 300px; box-sizing: border-box">
+<span style="width: 48px; height: 48px; border-radius: 12px; background: #F4F4F4; display: inline-flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/></svg></span>
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">AI Integrations</span>
+<span style="font-size: 14px; line-height: 1.6; color: #525252; flex: 1">LLM features, assistants, RAG search and on‑device ML inside real products.</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">OpenAI · Claude · LangChain</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500">[08] projects<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a>
+</div>
+</section>
+
+<!-- FEATURED -->
+<section aria-labelledby="featured-title" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Selected work</span>
+<h2 id="featured-title" style="margin: 0; font-size: clamp(36px, 4.4vw, 56px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">Featured projects</h2>
+</div>
+<a href="Work.dc.html" class="lnk" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 500; color: #0A0A0A; text-decoration: none">View all projects<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px">
+<sc-for list="{{ featured }}" as="p" hint-placeholder-count="3">
+<dc-import name="ProjectCard" project="{{ p }}" hint-size="100%,460px"></dc-import>
+</sc-for>
+</div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="cta-title" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 112px">
+<div style="background: #F5F5F5; border-radius: 24px; padding: clamp(32px, 6vw, 72px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 620px">
+<h2 id="cta-title" style="margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1.02; letter-spacing: -0.035em; font-weight: 700">Have an app idea?<br>Let’s build it together.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #525252">Mobile app, web platform or an AI feature for your product. Tell me what you need and I’ll reply within [48 hours].</p>
+</div>
+<a href="Contact.dc.html" class="btn btn-dark" style="display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 26px; background: #0A0A0A; color: #FFFFFF; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Start a project<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+</div>
+</section>
+</main>
+
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      featured: [
+        { title: 'Pulse', kind: 'Mobile App · iOS & Android', summary: 'A fitness companion that helps people build healthy habits and track progress.', visual: 'phone', tags: ['Kotlin', 'Swift', 'Firebase'], href: 'ProjectMobile.dc.html' },
+        { title: 'Forma', kind: 'Web App · SaaS', summary: 'A business analytics platform with real‑time dashboards and team reports.', visual: 'laptop', tags: ['Next.js', 'Node.js', 'PostgreSQL'], href: 'ProjectWeb.dc.html' },
+        { title: 'Atlas', kind: 'AI App · Web', summary: 'An assistant that searches, analyzes and summarizes a company’s documents.', visual: 'ai', tags: ['OpenAI', 'LangChain', 'Python'], href: 'ProjectWeb.dc.html' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

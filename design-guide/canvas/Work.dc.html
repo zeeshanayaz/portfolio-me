@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Work — Portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0A0A0A}a:hover{color:#404040}
+.btn{transition:transform .2s ease, background-color .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark:hover{background:#262626 !important;color:#FFFFFF !important}
+.lnk{transition:color .2s ease}
+.lnk:hover{color:#0A0A0A !important}
+.chip{transition:background-color .2s ease, border-color .2s ease;cursor:pointer}
+.chip:hover{border-color:#0A0A0A !important}
+.card{transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(0,0,0,.28);border-color:#D4D4D4 !important}
+a:focus-visible,button:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px}
+</style>
+</helmet>
+<div style="font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; min-height: 100vh">
+<dc-import name="Header" active="work" hint-size="100%,73px"></dc-import>
+<main style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 112px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 620px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">My projects</span>
+<h1 style="margin: 0; font-size: clamp(44px, 6vw, 80px); line-height: 0.98; letter-spacing: -0.045em; font-weight: 700">Selected Work</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #525252">Mobile apps, web platforms, websites and AI products I’ve designed, built and shipped.</p>
+</div>
+<span style="font-family: 'Geist Mono', monospace; font-size: 13px; color: #6B6B6B">Showing {{ count }} of {{ total }}</span>
+</div>
+
+<div role="group" aria-label="Filter projects by domain" style="display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid #EDEDED; padding-bottom: 28px">
+<sc-for list="{{ filters }}" as="f" hint-placeholder-count="5">
+<sc-if value="{{ f.on }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="chip" aria-pressed="true" onClick="{{ f.pick }}" style="height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #0A0A0A; background: #0A0A0A; color: #FFFFFF; font-family: 'Geist', sans-serif; font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px">{{ f.label }}<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">{{ f.n }}</span></button>
+</sc-if>
+<sc-if value="{{ f.off }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="chip" aria-pressed="false" onClick="{{ f.pick }}" style="height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #DADADA; background: #FFFFFF; color: #262626; font-family: 'Geist', sans-serif; font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px">{{ f.label }}<span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">{{ f.n }}</span></button>
+</sc-if>
+</sc-for>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px">
+<sc-for list="{{ visible }}" as="p" hint-placeholder-count="6">
+<dc-import name="ProjectCard" project="{{ p }}" hint-size="100%,460px"></dc-import>
+</sc-for>
+</div>
+</main>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1980}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { filter: 'all' };
+  }
+  renderVals() {
+    const projects = [
+      { title: 'Pulse', kind: 'Mobile App · iOS & Android', summary: 'A fitness companion that helps people build healthy habits and track progress.', visual: 'phone', tags: ['Kotlin', 'Swift', 'Firebase'], href: 'ProjectMobile.dc.html', cats: ['mobile'] },
+      { title: 'Forma', kind: 'Web App · SaaS', summary: 'A business analytics platform with real‑time dashboards and team reports.', visual: 'laptop', tags: ['Next.js', 'Node.js', 'PostgreSQL'], href: 'ProjectWeb.dc.html', cats: ['web'] },
+      { title: 'Atlas', kind: 'AI App · Web', summary: 'An assistant that searches, analyzes and summarizes a company’s documents.', visual: 'ai', tags: ['OpenAI', 'LangChain', 'Python'], href: 'ProjectWeb.dc.html', cats: ['ai', 'web'] },
+      { title: 'Echo', kind: 'Mobile App · AI', summary: 'Voice notes that transcribe and summarize themselves, on device.', visual: 'voice', tags: ['Flutter', 'Whisper', 'Claude API'], href: 'ProjectMobile.dc.html', cats: ['mobile', 'ai'] },
+      { title: 'Harbor & Co.', kind: 'Website · Marketing', summary: 'A fast, SEO‑ready company site with a CMS the team edits themselves.', visual: 'browser', tags: ['Next.js', 'Tailwind', 'Sanity'], href: 'ProjectWeb.dc.html', cats: ['site'] },
+      { title: 'Ledger', kind: 'Mobile App · Android', summary: 'A personal expense tracker with budgets, insights and offline sync.', visual: 'phone', tags: ['Kotlin', 'Compose', 'Room'], href: 'ProjectMobile.dc.html', cats: ['mobile'] }
+    ];
+    const defs = [
+      { id: 'all', label: 'All' },
+      { id: 'mobile', label: 'Mobile Apps' },
+      { id: 'web', label: 'Web Apps' },
+      { id: 'site', label: 'Websites' },
+      { id: 'ai', label: 'AI' }
+    ];
+    const cur = this.state.filter;
+    const filters = defs.map((d) => ({
+      ...d,
+      n: d.id === 'all' ? projects.length : projects.filter((p) => p.cats.includes(d.id)).length,
+      on: d.id === cur,
+      off: d.id !== cur,
+      pick: () => this.setState({ filter: d.id })
+    }));
+    const visible = cur === 'all' ? projects : projects.filter((p) => p.cats.includes(cur));
+    return { filters, visible, count: visible.length, total: projects.length };
+  }
+}
+</script>
+</body>
+</html>

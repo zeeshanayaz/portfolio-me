@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blog — Portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0A0A0A}a:hover{color:#404040}
+.card{transition:transform .25s ease, box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(0,0,0,.28)}
+.chip{cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px}
+</style>
+</helmet>
+<div style="font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; min-height: 100vh">
+<dc-import name="Header" active="blog" hint-size="100%,73px"></dc-import>
+<main style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 112px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 620px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Insights</span>
+<h1 style="margin: 0; font-size: clamp(48px, 6.4vw, 88px); line-height: 0.95; letter-spacing: -0.045em; font-weight: 700">Blog</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #525252">Notes and tutorials on mobile development, the web and building with AI.</p>
+</div>
+
+<!-- Featured -->
+<a href="Blog.dc.html" class="card" style="display: flex; flex-wrap: wrap; border: 1px solid #EAEAEA; border-radius: 22px; overflow: hidden; text-decoration: none; color: #0A0A0A">
+<div style="flex: 1 1 460px; min-height: 320px; background: #0A0A0A; display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
+<div style="width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 10px; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 1.6; color: #A3A3A3">
+<span><span style="color: #FAFAFA">const</span> answer = <span style="color: #FAFAFA">await</span> client.messages.create({</span>
+<span style="padding-left: 20px">model, max_tokens: 1024,</span>
+<span style="padding-left: 20px">messages: [{ role: <span style="color: #D4D4D4">'user'</span>, content }]</span>
+<span>});</span>
+<span style="width: 10px; height: 18px; background: #FAFAFA"></span>
+</div>
+</div>
+<div style="flex: 1 1 380px; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+<div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap"><span style="font-family: 'Geist Mono', monospace; font-size: 11px; color: #404040; background: #F5F5F5; border-radius: 6px; padding: 4px 8px">AI</span><span style="font-size: 13px; color: #6B6B6B">[Nov 18, 2026] · 8 min read</span></div>
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 700">Adding an LLM assistant to a production mobile app</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #525252">[One‑line excerpt of the article goes here.]</p>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600">Read article<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</div>
+</a>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px">
+<sc-for list="{{ posts }}" as="post" hint-placeholder-count="3">
+<a href="Blog.dc.html" class="card" style="display: flex; flex-direction: column; border: 1px solid #EAEAEA; border-radius: 18px; overflow: hidden; text-decoration: none; color: #0A0A0A">
+<div style="height: 200px; background: #171717; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ post.isPhone }}" hint-placeholder-val="{{ false }}"><div style="width: 90px; height: 170px; border-radius: 20px; background: #0A0A0A; border: 4px solid #333333; transform: translateY(24px) rotate(-6deg); display: flex; align-items: center; justify-content: center"><span style="width: 36px; height: 36px; border-radius: 50%; border: 3px solid #FAFAFA"></span></div></sc-if>
+<sc-if value="{{ post.isCode }}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-direction: column; gap: 8px; width: 60%"><div style="height: 6px; width: 70%; background: #525252; border-radius: 3px"></div><div style="height: 6px; width: 90%; background: #404040; border-radius: 3px; margin-left: 16px"></div><div style="height: 6px; width: 55%; background: #FAFAFA; border-radius: 3px; margin-left: 16px"></div><div style="height: 6px; width: 40%; background: #404040; border-radius: 3px"></div></div></sc-if>
+<sc-if value="{{ post.isChart }}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 200 100" style="width: 60%" aria-hidden="true"><path d="M0 80 L40 64 L80 70 L120 36 L160 44 L200 12" fill="none" stroke="#FAFAFA" stroke-width="2.5"/><path d="M0 90 L40 84 L80 86 L120 70 L160 74 L200 56" fill="none" stroke="#525252" stroke-width="2"/></svg></sc-if>
+</div>
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<div style="display: flex; gap: 10px; align-items: center"><span style="font-family: 'Geist Mono', monospace; font-size: 11px; color: #404040; background: #F5F5F5; border-radius: 6px; padding: 4px 8px">{{ post.tag }}</span><span style="font-size: 13px; color: #6B6B6B">{{ post.date }}</span></div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; flex: 1">{{ post.title }}</h3>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600">Read more<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</div>
+</a>
+</sc-for>
+</div>
+</main>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const posts = [
+      { tag: 'Mobile', date: '[Oct 30, 2026]', title: 'Jetpack Compose performance tips I learned the hard way', v: 'phone' },
+      { tag: 'Web', date: '[Oct 02, 2026]', title: 'A practical Next.js setup for small product teams', v: 'code' },
+      { tag: 'AI', date: '[Sep 14, 2026]', title: 'Measuring answer quality in RAG apps', v: 'chart' }
+    ];
+    return { posts: posts.map((p) => ({ ...p, isPhone: p.v === 'phone', isCode: p.v === 'code', isChart: p.v === 'chart' })) };
+  }
+}
+</script>
+</body>
+</html>

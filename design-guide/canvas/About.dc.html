@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About — Portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0A0A0A}a:hover{color:#404040}
+.btn{transition:transform .2s ease, background-color .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark:hover{background:#262626 !important;color:#FFFFFF !important}
+.btn-line:hover{background:#F5F5F5 !important}
+.lnk{transition:color .2s ease}
+.lnk:hover{color:#0A0A0A !important}
+a:focus-visible,button:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px}
+</style>
+</helmet>
+<div style="font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; min-height: 100vh">
+<dc-import name="Header" active="about" hint-size="100%,73px"></dc-import>
+<main>
+<section aria-labelledby="a-title" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 96px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Get to know me</span>
+<h1 id="a-title" style="margin: 0; font-size: clamp(48px, 6.4vw, 88px); line-height: 0.95; letter-spacing: -0.045em; font-weight: 700">About Me</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #404040; max-width: 540px">I’m a mobile‑first software engineer who loves turning ideas into products people use every day. Most of my work is native iOS and Android, and I build the web platforms and AI features around them.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #525252; max-width: 540px">[Second paragraph: where you’re based, the kind of teams you work with, and what you care about in a project.]</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; gap: 12px; align-items: center; font-size: 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>[8]+ years building mobile and web products</li>
+<li style="display: flex; gap: 12px; align-items: center; font-size: 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Native Android &amp; iOS, plus cross‑platform</li>
+<li style="display: flex; gap: 12px; align-items: center; font-size: 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Shipping LLM features into real apps</li>
+</ul>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="https://example.com/resume.pdf" class="btn btn-dark" aria-label="Download my resume as PDF" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #0A0A0A; color: #FFFFFF; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Download resume<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+<a href="Contact.dc.html" class="btn btn-line" style="display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: #FFFFFF; color: #0A0A0A; border: 1px solid #0A0A0A; border-radius: 10px; font-size: 15px; font-weight: 500; text-decoration: none">Work with me<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center">
+<div style="position: relative; width: 100%; max-width: 440px; padding: 0 0 40px 40px; box-sizing: border-box">
+<div style="position: absolute; left: 0; bottom: 0; width: 46%; height: 44%; background: #E5E5E5; border-radius: 18px"></div>
+<div role="img" aria-label="Portrait photo placeholder" style="position: relative; height: 480px; border-radius: 20px; background: #D9D9D9; display: flex; align-items: flex-end; justify-content: center; overflow: hidden">
+<svg viewBox="0 0 200 220" style="width: 70%; display: block" aria-hidden="true"><circle cx="100" cy="78" r="44" fill="#BDBDBD"/><path d="M20 220c0-50 36-86 80-86s80 36 80 86z" fill="#BDBDBD"/></svg>
+<span style="position: absolute; top: 16px; left: 16px; font-family: 'Geist Mono', monospace; font-size: 11px; color: #404040; background: #FFFFFF; border-radius: 6px; padding: 4px 8px">[Your photo · B&amp;W]</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section aria-labelledby="xp-title" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">Experience</span>
+<h2 id="xp-title" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">Where I’ve worked</h2>
+</div>
+<ol style="flex: 2 1 560px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+<sc-for list="{{ roles }}" as="r" hint-placeholder-count="3">
+<li style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 28px 0; border-top: 1px solid #EDEDED">
+<span style="flex: 0 0 150px; font-family: 'Geist Mono', monospace; font-size: 13px; color: #6B6B6B; padding-top: 4px">{{ r.dates }}</span>
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.02em">{{ r.title }}</h3>
+<span style="font-size: 14px; color: #404040">{{ r.company }}</span>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: #525252">{{ r.summary }}</p>
+</div>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<!-- PRINCIPLES -->
+<section aria-labelledby="pr-title" style="background: #F5F5F5">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #525252">How I work</span>
+<h2 id="pr-title" style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1; letter-spacing: -0.035em; font-weight: 700">From idea to store listing</h2>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<li style="background: #FFFFFF; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">01</span><span style="font-size: 18px; font-weight: 600">Discover</span><span style="font-size: 14px; line-height: 1.6; color: #525252">Understand the users, the goal and the constraints before writing code.</span></li>
+<li style="background: #FFFFFF; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">02</span><span style="font-size: 18px; font-weight: 600">Design &amp; plan</span><span style="font-size: 14px; line-height: 1.6; color: #525252">Flows, architecture and a release plan everyone agrees on.</span></li>
+<li style="background: #FFFFFF; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #6B6B6B">03</span><span style="font-size: 18px; font-weight: 600">Build</span><span style="font-size: 14px; line-height: 1.6; color: #525252">Short cycles with weekly builds you can install and test.</span></li>
+<li style="background: #0A0A0A; color: #FAFAFA; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #A3A3A3">04</span><span style="font-size: 18px; font-weight: 600">Ship &amp; grow</span><span style="font-size: 14px; line-height: 1.6; color: #D4D4D4">Store release, analytics and iteration after launch.</span></li>
+</ol>
+</div>
+</section>
+</main>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      roles: [
+        { dates: '[2022] — Present', title: 'Senior Mobile Engineer', company: '[Company name] · [City / Remote]', summary: '[What you own, the apps you ship and the impact in one or two lines.]' },
+        { dates: '[2019] — [2022]', title: 'Mobile & Web Developer', company: '[Company name] · [City / Remote]', summary: '[Key products, platforms and a highlight.]' },
+        { dates: '[2017] — [2019]', title: 'Android Developer', company: '[Company name] · [City / Remote]', summary: '[Where you started and what you learned.]' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

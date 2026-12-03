@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Menu — mobile</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+a{color:#FAFAFA}a:hover{color:#D4D4D4}
+a:focus-visible,button:focus-visible{outline:2px solid #FAFAFA;outline-offset:3px}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; font-family: 'Geist', system-ui, sans-serif; color: #FAFAFA; background: #0A0A0A; display: flex; flex-direction: column">
+<div style="height: 64px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #262626">
+<a href="MobileHome.dc.html" style="font-size: 20px; font-weight: 700; letter-spacing: -0.04em; color: #FAFAFA; text-decoration: none">zeeshan<span style="color: #737373">.</span></a>
+<a href="MobileHome.dc.html" aria-label="Close menu" style="width: 44px; height: 44px; border-radius: 10px; border: 1px solid #333333; display: inline-flex; align-items: center; justify-content: center; color: #FAFAFA"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+</div>
+<nav aria-label="Primary" style="flex: 1; padding: 24px 20px; display: flex; flex-direction: column">
+<sc-for list="{{ links }}" as="l" hint-placeholder-count="6">
+<a href="{{ l.href }}" style="display: flex; align-items: center; justify-content: space-between; min-height: 68px; border-bottom: 1px solid #1F1F1F; font-size: 34px; font-weight: 700; letter-spacing: -0.04em; color: #FAFAFA; text-decoration: none"><span style="display: inline-flex; align-items: baseline; gap: 14px"><span style="font-family: 'Geist Mono', monospace; font-size: 12px; font-weight: 400; letter-spacing: 0; color: #8F8F8F">{{ l.n }}</span>{{ l.label }}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8F8F8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+</sc-for>
+</nav>
+<div style="padding: 20px 20px 32px; display: flex; flex-direction: column; gap: 16px">
+<a href="Contact.dc.html" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 52px; background: #FAFAFA; color: #0A0A0A; border-radius: 10px; font-size: 15px; font-weight: 600; text-decoration: none">Let’s Talk<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<div style="display: flex; justify-content: space-between; font-size: 13px; color: #8F8F8F"><span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #22C55E"></span>Available for work</span><span>GitHub · LinkedIn</span></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      links: [
+        { n: '01', label: 'Home', href: 'MobileHome.dc.html' },
+        { n: '02', label: 'Work', href: 'Work.dc.html' },
+        { n: '03', label: 'About', href: 'About.dc.html' },
+        { n: '04', label: 'Stack', href: 'Stack.dc.html' },
+        { n: '05', label: 'Blog', href: 'Blog.dc.html' },
+        { n: '06', label: 'Contact', href: 'Contact.dc.html' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

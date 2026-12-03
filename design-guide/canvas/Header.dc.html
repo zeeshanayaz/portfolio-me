@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Header</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<header style="font-family: 'Geist', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; border-bottom: 1px solid #EDEDED; width: 100%; box-sizing: border-box">
+<nav aria-label="Primary" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; min-height: 72px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap">
+<a href="Main.dc.html" style="font-size: 22px; font-weight: 700; letter-spacing: -0.04em; color: #0A0A0A; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">zeeshan<span style="color: #A3A3A3">.</span></a>
+<div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap">
+<sc-for list="{{ links }}" as="l" hint-placeholder-count="5">
+<sc-if value="{{ l.on }}" hint-placeholder-val="{{ false }}">
+<a href="{{ l.href }}" aria-current="page" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 14px; font-weight: 600; color: #0A0A0A; text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 1.5px">{{ l.label }}</a>
+</sc-if>
+<sc-if value="{{ l.off }}" hint-placeholder-val="{{ true }}">
+<a href="{{ l.href }}" class="lnk" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 14px; font-weight: 500; color: #525252; text-decoration: none">{{ l.label }}</a>
+</sc-if>
+</sc-for>
+</div>
+<a href="Contact.dc.html" class="btn btn-dark" style="display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; background: #0A0A0A; color: #FFFFFF; border-radius: 9px; font-size: 14px; font-weight: 500; text-decoration: none">Let’s Talk<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</nav>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"enum","options":["home","work","about","stack","blog","contact"],"default":"home"},"$preview":{"width":1440,"height":80}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const active = this.props.active ?? 'home';
+    const items = [
+      { id: 'work', label: 'Work', href: 'Work.dc.html' },
+      { id: 'about', label: 'About', href: 'About.dc.html' },
+      { id: 'stack', label: 'Stack', href: 'Stack.dc.html' },
+      { id: 'blog', label: 'Blog', href: 'Blog.dc.html' },
+      { id: 'contact', label: 'Contact', href: 'Contact.dc.html' }
+    ];
+    return { links: items.map((i) => ({ ...i, on: i.id === active, off: i.id !== active })) };
+  }
+}
+</script>
+</body>
+</html>
