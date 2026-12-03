@@ -1,0 +1,31 @@
+[
+  {
+    "company": "[Company name]",
+    "position": "Senior Mobile Engineer",
+    "employmentType": "Full-time",
+    "location": "[City / Remote]",
+    "start": "2022-01",
+    "summary": "[What you own, the apps you ship and the impact in one or two lines.]",
+    "achievements": [
+      "[A concrete achievement]"
+    ]
+  },
+  {
+    "company": "[Company name]",
+    "position": "Mobile & Web Developer",
+    "employmentType": "Full-time",
+    "location": "[City / Remote]",
+    "start": "2019-01",
+    "end": "2022-01",
+    "summary": "[Key products, platforms and a highlight.]"
+  },
+  {
+    "company": "[Company name]",
+    "position": "Android Developer",
+    "employmentType": "Full-time",
+    "location": "[City / Remote]",
+    "start": "2017-01",
+    "end": "2019-01",
+    "summary": "[Where you started and what you learned.]"
+  }
+]

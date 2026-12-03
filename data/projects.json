@@ -1,0 +1,248 @@
+{
+  "categories": [
+    { "id": "mobile", "label": "Mobile Apps", "short": "Mobile" },
+    { "id": "web", "label": "Web Apps", "short": "Web" },
+    { "id": "website", "label": "Websites", "short": "Websites" },
+    { "id": "ai", "label": "AI", "short": "AI" }
+  ],
+  "projects": [
+    {
+      "slug": "pulse",
+      "title": "Pulse",
+      "subtitle": "Fitness companion app",
+      "type": "mobile",
+      "categories": ["mobile"],
+      "kind": "Mobile App · iOS & Android",
+      "featured": true,
+      "year": "2025",
+      "visual": "phone",
+      "summary": "A fitness companion that helps people build healthy habits and track progress.",
+      "description": "A mobile app that helps people build healthy habits, track progress and stay motivated with personalized insights.",
+      "projectType": "Sample project",
+      "role": "Lead Mobile Developer",
+      "platforms": ["iOS", "Android"],
+      "duration": "[6 months]",
+      "tech": ["Kotlin", "Jetpack Compose", "Swift", "SwiftUI", "Firebase", "HealthKit"],
+      "features": [
+        { "title": "Habit tracking with reminders" },
+        { "title": "Weekly progress charts" },
+        { "title": "AI‑personalized tips" },
+        { "title": "Offline‑first sync" }
+      ],
+      "challenge": "[Describe the problem: who the users were, what was not working, and what the client needed from the app.]",
+      "solution": "[Describe your solution: architecture, key decisions, and how you shipped it to both stores.]",
+      "results": [
+        { "value": "[50k+]", "label": "Downloads across both stores" },
+        { "value": "[4.7]", "label": "Average store rating" },
+        { "value": "[99.8%]", "label": "Crash‑free sessions" },
+        { "value": "[6 mo]", "label": "Idea to launch" }
+      ],
+      "screens": [
+        {
+          "caption": "Onboarding",
+          "image": { "src": "/projects/pulse/onboarding.webp", "alt": "Placeholder phone screen for the Pulse onboarding flow", "width": 540, "height": 1120 }
+        },
+        {
+          "caption": "Today",
+          "image": { "src": "/projects/pulse/today.webp", "alt": "Placeholder phone screen for the Pulse daily progress view", "width": 540, "height": 1120 }
+        },
+        {
+          "caption": "Habit detail",
+          "image": { "src": "/projects/pulse/habit-detail.webp", "alt": "Placeholder phone screen for a single Pulse habit", "width": 540, "height": 1120 }
+        },
+        {
+          "caption": "Weekly progress",
+          "image": { "src": "/projects/pulse/weekly-progress.webp", "alt": "Placeholder phone screen for the Pulse weekly progress chart", "width": 540, "height": 1120 }
+        },
+        {
+          "caption": "Profile & goals",
+          "image": { "src": "/projects/pulse/profile.webp", "alt": "Placeholder phone screen for the Pulse profile and goals", "width": 540, "height": 1120 }
+        }
+      ],
+      "links": {
+        "appStore": "https://apps.apple.com/",
+        "playStore": "https://play.google.com/store",
+        "github": "https://github.com/"
+      }
+    },
+    {
+      "slug": "forma",
+      "title": "Forma",
+      "subtitle": "Business analytics platform",
+      "type": "web",
+      "categories": ["web"],
+      "kind": "Web App · SaaS",
+      "featured": true,
+      "year": "2025",
+      "visual": "laptop",
+      "summary": "A business analytics platform with real‑time dashboards and team reports.",
+      "description": "A SaaS platform that turns a company’s sales and operations data into live dashboards, scheduled reports and alerts the whole team can read.",
+      "projectType": "Sample project",
+      "role": "Full‑stack Developer",
+      "platforms": ["Web"],
+      "tech": ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Tailwind CSS", "Vercel"],
+      "features": [
+        { "title": "Real‑time dashboards", "description": "Live charts that update as new data lands." },
+        { "title": "Scheduled team reports", "description": "Weekly summaries delivered by email." },
+        { "title": "Role‑based access", "description": "Admins, editors and viewers per workspace." },
+        { "title": "CSV and API imports", "description": "Bring data in from spreadsheets or other tools." }
+      ],
+      "challenge": "[What problem the team had, and why spreadsheets and existing tools weren’t enough.]",
+      "solution": "[Architecture, data model, the hardest technical decision and how the product reached users.]",
+      "steps": [
+        { "title": "Connect", "description": "Import from CSV, a database or a REST API." },
+        { "title": "Model", "description": "Map raw columns to metrics the team understands." },
+        { "title": "Visualize", "description": "Build dashboards from reusable chart blocks." },
+        { "title": "Share", "description": "Invite the team and schedule reports by email." }
+      ],
+      "architecture": {
+        "frontend": "Next.js App Router, Server Components, Tailwind CSS",
+        "backend": "Node.js route handlers and background jobs",
+        "database": "PostgreSQL with Prisma",
+        "apis": "REST import connectors, transactional email"
+      },
+      "links": {
+        "live": "https://example.com/",
+        "github": "https://github.com/"
+      }
+    },
+    {
+      "slug": "atlas",
+      "title": "Atlas",
+      "subtitle": "AI knowledge assistant",
+      "type": "ai",
+      "categories": ["ai", "web"],
+      "kind": "AI App · Web",
+      "featured": true,
+      "year": "2025",
+      "visual": "ai",
+      "summary": "An assistant that searches, analyzes and summarizes a company’s documents.",
+      "description": "Ask questions in plain language and get cited answers from a company’s own documents, wikis and tickets.",
+      "projectType": "Sample project",
+      "role": "Full‑stack & AI Engineer",
+      "platforms": ["Web", "Slack bot"],
+      "tech": ["Next.js", "FastAPI", "LangChain", "OpenAI", "pgvector", "Vercel"],
+      "features": [
+        { "title": "Cited answers", "description": "Every claim links back to its source document." },
+        { "title": "Scheduled syncing", "description": "PDFs, Notion, Drive and tickets stay up to date." },
+        { "title": "Slack bot", "description": "Ask questions without leaving the team chat." },
+        { "title": "Answer quality dashboard", "description": "Track accuracy and gaps over time." }
+      ],
+      "challenge": "[What problem the team had, and why search alone wasn’t enough.]",
+      "solution": "[Architecture, model choice, evaluation and guardrails, and how it reached users.]",
+      "steps": [
+        { "title": "Ingest", "description": "PDFs, Notion, Drive and tickets synced on a schedule." },
+        { "title": "Embed", "description": "Chunked and embedded into a pgvector index." },
+        { "title": "Retrieve", "description": "Hybrid search picks the most relevant passages." },
+        { "title": "Generate", "description": "An LLM writes the answer, grounded in those passages." },
+        { "title": "Cite", "description": "Every claim links back to its source document." }
+      ],
+      "results": [
+        { "value": "[−40%]", "label": "Support tickets about internal policy" },
+        { "value": "[2.1 s]", "label": "Median time to a cited answer" },
+        { "value": "[12k]", "label": "Documents indexed" }
+      ],
+      "architecture": {
+        "frontend": "Next.js chat UI with streaming responses",
+        "backend": "FastAPI service for ingestion and retrieval",
+        "database": "PostgreSQL with pgvector",
+        "ai": "Retrieval‑augmented generation with citations, LangChain orchestration"
+      },
+      "screens": [
+        { "caption": "Admin: sources and sync status" },
+        { "caption": "Answer quality dashboard" }
+      ],
+      "links": {
+        "demo": "https://example.com/",
+        "caseStudy": "https://example.com/",
+        "github": "https://github.com/"
+      }
+    },
+    {
+      "slug": "echo",
+      "title": "Echo",
+      "subtitle": "Voice notes that summarize themselves",
+      "type": "mobile",
+      "categories": ["mobile", "ai"],
+      "kind": "Mobile App · AI",
+      "year": "2024",
+      "visual": "voice",
+      "summary": "Voice notes that transcribe and summarize themselves, on device.",
+      "description": "A voice‑notes app that records, transcribes and summarizes on the device, so notes stay private and work offline.",
+      "projectType": "Sample project",
+      "role": "Mobile & AI Developer",
+      "platforms": ["iOS", "Android"],
+      "tech": ["Flutter", "Whisper", "Claude API", "SQLite"],
+      "features": [
+        { "title": "On‑device transcription" },
+        { "title": "One‑tap summaries" },
+        { "title": "Searchable note history" },
+        { "title": "Works offline" }
+      ],
+      "challenge": "[Describe the problem and what users needed.]",
+      "solution": "[Describe the solution and how it shipped.]",
+      "screens": [
+        { "caption": "Record" },
+        { "caption": "Transcript" },
+        { "caption": "Summary" },
+        { "caption": "Library" }
+      ],
+      "links": {
+        "playStore": "https://play.google.com/store"
+      }
+    },
+    {
+      "slug": "harbor-and-co",
+      "title": "Harbor & Co.",
+      "subtitle": "Company marketing site",
+      "type": "website",
+      "categories": ["website"],
+      "kind": "Website · Marketing",
+      "year": "2024",
+      "visual": "browser",
+      "summary": "A fast, SEO‑ready company site with a CMS the team edits themselves.",
+      "description": "A marketing site with a headless CMS, so the team can publish pages and case studies without waiting on a developer.",
+      "projectType": "Sample project",
+      "role": "Web Developer",
+      "platforms": ["Web"],
+      "tech": ["Next.js", "Tailwind CSS", "Sanity"],
+      "features": [
+        { "title": "Editable page builder", "description": "Reusable blocks the team arranges in the CMS." },
+        { "title": "SEO‑ready", "description": "Metadata, sitemap and structured data from content." },
+        { "title": "Fast everywhere", "description": "Static pages served from the edge." }
+      ],
+      "challenge": "[What the old site made hard, and what the team needed.]",
+      "solution": "[How the site and CMS were structured, and how it launched.]",
+      "links": {
+        "website": "https://example.com/"
+      }
+    },
+    {
+      "slug": "ledger",
+      "title": "Ledger",
+      "subtitle": "Personal expense tracker",
+      "type": "mobile",
+      "categories": ["mobile"],
+      "kind": "Mobile App · Android",
+      "year": "2023",
+      "visual": "phone",
+      "summary": "A personal expense tracker with budgets, insights and offline sync.",
+      "description": "An Android app for tracking spending against monthly budgets, with insights and sync that works offline.",
+      "projectType": "Sample project",
+      "role": "Android Developer",
+      "platforms": ["Android"],
+      "tech": ["Kotlin", "Jetpack Compose", "Room"],
+      "features": [
+        { "title": "Monthly budgets" },
+        { "title": "Spending insights" },
+        { "title": "Offline sync" }
+      ],
+      "challenge": "[Describe the problem and what users needed.]",
+      "solution": "[Describe the solution and how it shipped.]",
+      "links": {
+        "playStore": "https://play.google.com/store",
+        "github": "https://github.com/"
+      }
+    }
+  ]
+}

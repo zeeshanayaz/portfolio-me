@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio
 
-## Getting Started
+A personal developer portfolio for a mobile & full-stack developer: home, work (filterable), project case studies, about, tech stack, blog and contact. Built with Next.js 16 (App Router, Cache Components), React 19, TypeScript and Tailwind CSS v4. The visual design lives in [`design-guide/`](design-guide/README.md).
 
-First, run the development server:
+Every page is prerendered at build time from local JSON and Markdown. No database or CMS.
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Dev server (Turbopack) |
+| `npm run build` | Production build. Also type-checks and fails if any page stops being static |
+| `npm run start` | Serve the production build |
+| `npm run lint` | ESLint |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All content is in `data/` (JSON) and `content/blog/` (Markdown). Components only render it; you shouldn't need to touch TSX to change text, projects or links.
 
-## Learn More
+| File | Holds |
+| --- | --- |
+| `data/site.json` | Name, brand, production URL, email, location, availability, resume path, SEO defaults |
+| `data/navigation.json` | Header, mobile menu and footer links |
+| `data/pages.json` | Headings and copy for every page and section |
+| `data/about.json` | Bio, highlights, values, optional photo and interests |
+| `data/stats.json` | The four home-page stats |
+| `data/services.json` | The four domain cards (Mobile, Web, Websites, AI) |
+| `data/process.json` | The four-step process |
+| `data/experience.json`, `data/education.json` | Timelines on the About page |
+| `data/technologies.json` | Tech stack groups (Stack page and home preview) |
+| `data/projects.json` | Project categories and every project (cards, filters and case-study pages) |
+| `data/blog.json` | Blog categories and post metadata. Bodies are `content/blog/<slug>.md` |
+| `data/social-links.json` | GitHub, LinkedIn… (footer, contact, menu) |
+| `data/testimonials.json` | Genuine testimonials only. Empty means the section is hidden |
 
-To learn more about Next.js, take a look at the following resources:
+The shapes are defined in [`lib/types.ts`](lib/types.ts). When you add a field, add it to the type too. Leave optional fields out instead of using `""` or `null`. The build fails on duplicate slugs or unknown categories.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Adding a project
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Add an entry to `projects` in `data/projects.json` (copy an existing one). `slug` is the URL, so keep it kebab-case and stable.
+2. `type` picks the case-study layout: `mobile` uses phone mockups and a screens strip, `web` / `website` / `ai` use a browser frame.
+3. Without images, cards and case studies use drawn monochrome mockups (`visual`: `phone`, `voice`, `laptop`, `browser`, `ai`). To use real screenshots, put `.webp`/`.avif` files in `public/projects/<slug>/` and add `thumbnail`, `heroImage` or `screens[].image` with `src`, `alt`, `width` and `height`.
+4. `links` keys are all optional: `appStore`, `playStore` (official badges), `live`, `demo`, `website`, `caseStudy`, `github`. Only the links present are shown. New link types go in [`lib/links.ts`](lib/links.ts).
+5. Optional sections render only when their data exists: `results`, `steps`, `architecture`, `screens`, `overview`, `challenge`, `solution`, `duration`, `status`.
 
-## Deploy on Vercel
+### Adding a blog post
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Add metadata to `data/blog.json` and write `content/blog/<slug>.md`. Reading time and the table of contents (from `##`/`###` headings) are generated.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Placeholder content: replace before launch
+
+The repo ships with sample content so every page renders. Anything in `[brackets]` is a placeholder, following the design guide's convention.
+
+- **Projects** Pulse, Forma, Atlas, Echo, Harbor & Co. and Ledger are samples. Their `results`, store links and the screenshots in `public/projects/pulse/` (labelled "PLACEHOLDER SCREEN") are not real.
+- **Stats, experience, education, location, response time**: bracketed placeholders.
+- **Blog posts** are marked "Sample article" at the top.
+- **`site.json` `url`** is `https://example.com`. Set your real domain: canonical URLs, the sitemap and Open Graph tags depend on it.
+- **`site.json` `email`** and **`social-links.json`** URLs.
+- **Resume**: `public/resume/resume.pdf` is a one-page placeholder.
+- **Portrait**: add `photo` to `about.json` (a black-and-white image in `public/`) to replace the silhouette.
+
+## Contact form
+
+The form validates on the client and again on the server (zod), with a honeypot field and a minimum fill time against spam. It never fakes success: until a provider is configured, it shows a "not connected yet" message with your email address.
+
+Copy `.env.example` to `.env.local` and choose one option:
+
+- **Resend**: `CONTACT_PROVIDER=resend`, `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` (on a verified domain).
+- **Webhook**: `CONTACT_PROVIDER=webhook`, `CONTACT_WEBHOOK_URL`. Receives the message as JSON (Formspree, Zapier, Make…).
+
+Set the same variables in your hosting provider's environment settings.
+
+## Deploying
+
+Any Node.js host that runs `next start` works. On Vercel: import the repo, add the contact environment variables, deploy. Before the first deploy, set `url` in `data/site.json` to the production domain.
+
+## Project structure
+
+```text
+app/                 routes, metadata, sitemap.ts, robots.ts, OG images
+  contact/actions.ts server action for the contact form
+components/
+  layout/            header, mobile menu, footer
+  home/              home-page sections
+  projects/          card, thumbnails, mockups, gallery + lightbox, case-study sections
+  about/ blog/ contact/ shared/
+content/blog/        Markdown article bodies
+data/                all site content (JSON)
+lib/                 types, data loaders, blog renderer, link map, contact schema
+proxy.ts             returns a real 404 for unknown project/blog slugs
+public/              badges, resume, project images
+design-guide/        the approved design (reference only)
+```
+
+## Notes
+
+- **Dark mode** follows the visitor's system setting. Tokens are in `app/globals.css`.
+- **Motion** is CSS-only (scroll reveal, orbit, hover) and switches off with `prefers-reduced-motion`.
+- **Static by default**: the root layout exports `ensureStatic = 'navigation'`, so the build fails if a change adds request-time rendering.

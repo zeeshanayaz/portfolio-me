@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mobile",
+    "title": "Mobile Apps",
+    "description": "Native and cross‑platform apps for iOS and Android, built for performance and polish.",
+    "shortDescription": "Native and cross‑platform apps for iOS and Android.",
+    "icon": "smartphone",
+    "technologies": ["Kotlin", "Swift", "Flutter", "React Native"],
+    "features": ["Android applications", "iOS applications", "Cross-platform development", "Mobile API integration"]
+  },
+  {
+    "id": "web",
+    "title": "Web Apps",
+    "description": "Dashboards, admin panels and SaaS products with clean, scalable architecture.",
+    "shortDescription": "Dashboards, admin panels and SaaS products.",
+    "icon": "monitor",
+    "technologies": ["Next.js", "React", "Node.js"],
+    "features": ["Full-stack web applications", "SaaS platforms", "Admin dashboards", "E-commerce applications"]
+  },
+  {
+    "id": "website",
+    "title": "Websites",
+    "description": "Fast, SEO‑ready marketing and company sites that are easy to keep up to date.",
+    "shortDescription": "Fast, SEO‑ready marketing and company sites.",
+    "icon": "globe",
+    "technologies": ["Next.js", "Tailwind", "CMS"],
+    "features": ["Business websites", "Landing pages", "Headless CMS setups"]
+  },
+  {
+    "id": "ai",
+    "title": "AI Integrations",
+    "description": "LLM features, assistants, RAG search and on‑device ML inside real products.",
+    "shortDescription": "LLM features, assistants and RAG search.",
+    "icon": "sparkles",
+    "technologies": ["OpenAI", "Claude", "LangChain"],
+    "features": ["AI assistants and chatbots", "RAG-based systems", "AI automation", "LLM integrations"]
+  }
+]

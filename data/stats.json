@@ -1,0 +1,6 @@
+[
+  { "value": "[08]+", "label": "Years building software", "shortLabel": "Years building" },
+  { "value": "[50]+", "label": "Projects shipped", "shortLabel": "Projects shipped" },
+  { "value": "[20]+", "label": "Apps live on the stores", "shortLabel": "Apps on stores" },
+  { "value": "04", "label": "Domains: mobile, web, sites, AI", "shortLabel": "Domains" }
+]

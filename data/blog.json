@@ -1,0 +1,44 @@
+{
+  "categories": [
+    { "id": "web", "label": "Web Development", "short": "Web" },
+    { "id": "mobile", "label": "Mobile Development", "short": "Mobile" },
+    { "id": "ai", "label": "AI", "short": "AI" },
+    { "id": "programming", "label": "Programming", "short": "Programming" },
+    { "id": "tutorials", "label": "Tutorials", "short": "Tutorials" }
+  ],
+  "posts": [
+    {
+      "slug": "llm-assistant-in-a-mobile-app",
+      "title": "Adding an LLM assistant to a production mobile app",
+      "category": "ai",
+      "date": "2026-11-18",
+      "excerpt": "Where the model call should live, how to stream answers into native UI, and the guardrails worth adding before launch.",
+      "cover": "terminal",
+      "featured": true
+    },
+    {
+      "slug": "jetpack-compose-performance-tips",
+      "title": "Jetpack Compose performance tips I learned the hard way",
+      "category": "mobile",
+      "date": "2026-10-30",
+      "excerpt": "Stable parameters, lazy list keys and deferred state reads: the changes that removed the most recompositions.",
+      "cover": "phone"
+    },
+    {
+      "slug": "practical-nextjs-setup",
+      "title": "A practical Next.js setup for small product teams",
+      "category": "web",
+      "date": "2026-10-02",
+      "excerpt": "A folder layout, a data layer and a few defaults that keep a small Next.js codebase easy to change.",
+      "cover": "code"
+    },
+    {
+      "slug": "measuring-answer-quality-in-rag",
+      "title": "Measuring answer quality in RAG apps",
+      "category": "ai",
+      "date": "2026-09-14",
+      "excerpt": "A small evaluation set, three metrics and a weekly habit that catch regressions before users do.",
+      "cover": "chart"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "primary": [
+    { "label": "Work", "href": "/projects" },
+    { "label": "About", "href": "/about" },
+    { "label": "Stack", "href": "/stack" },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "cta": { "label": "Let’s Talk", "href": "/contact" },
+  "footer": [
+    {
+      "title": "Navigate",
+      "links": [
+        { "label": "Home", "href": "/" },
+        { "label": "Work", "href": "/projects" },
+        { "label": "About", "href": "/about" },
+        { "label": "Stack", "href": "/stack" },
+        { "label": "Blog", "href": "/blog" }
+      ]
+    },
+    {
+      "title": "Work",
+      "links": [
+        { "label": "Mobile Apps", "href": "/projects?category=mobile" },
+        { "label": "Web Apps", "href": "/projects?category=web" },
+        { "label": "Websites", "href": "/projects?category=website" },
+        { "label": "AI Projects", "href": "/projects?category=ai" }
+      ]
+    }
+  ],
+  "footerContact": { "title": "Get in touch", "label": "Start a project", "href": "/contact" }
+}

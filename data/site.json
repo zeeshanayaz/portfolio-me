@@ -1,0 +1,25 @@
+{
+  "brand": "zeeshan",
+  "name": "Zeeshan",
+  "role": "Mobile & Full-Stack Developer",
+  "title": "Zeeshan · Mobile & Full-Stack Developer",
+  "description": "Mobile-first software engineer building native iOS and Android apps, web platforms and AI-powered products, from first sketch to store listing.",
+  "url": "https://example.com",
+  "locale": "en_US",
+  "email": "hello@example.com",
+  "location": "[City, Country]",
+  "remote": "Remote worldwide",
+  "availability": {
+    "available": true,
+    "label": "Available for new projects",
+    "short": "Available for work",
+    "detail": "Open to freelance and full-time roles."
+  },
+  "responseTime": "[48 hours]",
+  "resumeUrl": "/resume/resume.pdf",
+  "footer": {
+    "tagline": "Building mobile apps, web platforms and AI features, one shipped product at a time.",
+    "builtWith": "Built with Next.js & Tailwind CSS"
+  },
+  "keywords": ["mobile developer", "full-stack developer", "iOS", "Android", "Next.js", "AI integration"]
+}

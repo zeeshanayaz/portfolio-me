@@ -1,0 +1,38 @@
+{
+  "fullName": "Zeeshan",
+  "title": "Mobile‑first software engineer",
+  "eyebrow": "Get to know me",
+  "heading": "About Me",
+  "shortBio": "I’m a mobile‑first software engineer who loves turning ideas into products people use every day. Most of my work is native iOS and Android, and I build the web platforms and AI features around them.",
+  "bio": [
+    "[Second paragraph: where you’re based, the kind of teams you work with, and what you care about in a project.]"
+  ],
+  "experienceSummary": "[8]+ years",
+  "highlights": [
+    "[8]+ years building mobile and web products",
+    "Native Android & iOS, plus cross‑platform",
+    "Shipping LLM features into real apps"
+  ],
+  "values": [
+    {
+      "title": "Clean code",
+      "description": "Readable, tested code that the next developer can change with confidence."
+    },
+    {
+      "title": "Scalable architecture",
+      "description": "Structures that hold up as the product, the team and the traffic grow."
+    },
+    {
+      "title": "User‑focused",
+      "description": "Every decision starts with the people who will use the product."
+    },
+    {
+      "title": "Problem‑solving",
+      "description": "Find the real problem first, then the simplest thing that solves it."
+    },
+    {
+      "title": "Continuous learning",
+      "description": "New platforms and models ship every month. Staying curious is part of the job."
+    }
+  ]
+}

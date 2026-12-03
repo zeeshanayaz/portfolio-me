@@ -1,0 +1,82 @@
+{
+  "categories": [
+    {
+      "id": "mobile",
+      "title": "Mobile",
+      "technologies": [
+        { "name": "Kotlin" },
+        { "name": "Jetpack Compose", "monogram": "JC" },
+        { "name": "Swift" },
+        { "name": "SwiftUI", "monogram": "SU" },
+        { "name": "Flutter" },
+        { "name": "React Native", "monogram": "RN" }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "technologies": [
+        { "name": "Next.js", "description": "React framework for modern applications." },
+        { "name": "React" },
+        { "name": "TypeScript", "monogram": "TS" },
+        { "name": "Tailwind CSS", "monogram": "TW" }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "technologies": [
+        { "name": "Node.js" },
+        { "name": "Express" },
+        { "name": "Python" },
+        { "name": "FastAPI", "monogram": "FA" },
+        { "name": "Firebase" }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & ML",
+      "technologies": [
+        { "name": "OpenAI API", "monogram": "OA" },
+        { "name": "Claude API", "monogram": "CA" },
+        { "name": "LangChain", "monogram": "LC" },
+        { "name": "Hugging Face", "monogram": "HF" },
+        { "name": "Vector DBs", "monogram": "VD" },
+        { "name": "On‑device ML", "monogram": "ML" }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "technologies": [
+        { "name": "PostgreSQL", "monogram": "PG" },
+        { "name": "MongoDB", "monogram": "MD" },
+        { "name": "SQLite", "monogram": "SL" },
+        { "name": "Room" }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud & DevOps",
+      "technologies": [
+        { "name": "AWS" },
+        { "name": "Docker" },
+        { "name": "Vercel" },
+        { "name": "GitHub Actions", "monogram": "GA" },
+        { "name": "Fastlane" }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools & Platforms",
+      "technologies": [
+        { "name": "Android Studio", "monogram": "AS" },
+        { "name": "Xcode" },
+        { "name": "VS Code", "monogram": "VS" },
+        { "name": "Figma" },
+        { "name": "Postman" },
+        { "name": "Git" }
+      ]
+    }
+  ]
+}
