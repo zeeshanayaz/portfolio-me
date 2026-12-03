@@ -1,17 +1,18 @@
 {
-  "fullName": "Zeeshan",
-  "title": "Mobile‑first software engineer",
+  "fullName": "Muhammad Zeeshan",
+  "title": "Senior Mobile App Developer",
   "eyebrow": "Get to know me",
   "heading": "About Me",
-  "shortBio": "I’m a mobile‑first software engineer who loves turning ideas into products people use every day. Most of my work is native iOS and Android, and I build the web platforms and AI features around them.",
+  "shortBio": "I’m a mobile app developer with 6+ years building native and cross-platform apps with Flutter and Kotlin that are reliable, scalable and easy to maintain. I’ve taken 15+ apps from architecture to Play Store and App Store release.",
   "bio": [
-    "[Second paragraph: where you’re based, the kind of teams you work with, and what you care about in a project.]"
+    "I’m based in Karachi, Pakistan. I specialize in Clean Architecture, performance and smooth UX, and I enjoy turning complex requirements into practical product features. I’m comfortable owning a feature end to end and mentoring junior developers along the way."
   ],
-  "experienceSummary": "[8]+ years",
+  "experienceSummary": "6+ years",
   "highlights": [
-    "[8]+ years building mobile and web products",
-    "Native Android & iOS, plus cross‑platform",
-    "Shipping LLM features into real apps"
+    "6+ years shipping Android and iOS apps",
+    "15+ apps published with a 4.5+ average rating",
+    "Flutter and native Kotlin, Clean Architecture and MVVM",
+    "AI-assisted development with Claude, Copilot and Cursor"
   ],
   "values": [
     {
@@ -34,5 +35,10 @@
       "title": "Continuous learning",
       "description": "New platforms and models ship every month. Staying curious is part of the job."
     }
+  ],
+  "interests": [
+    "Volunteering at DevnCode",
+    "Teaching and mentoring",
+    "Hackathons"
   ]
 }

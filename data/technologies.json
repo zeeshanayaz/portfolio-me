@@ -4,78 +4,70 @@
       "id": "mobile",
       "title": "Mobile",
       "technologies": [
+        { "name": "Flutter", "description": "Main framework for cross-platform Android and iOS apps." },
         { "name": "Kotlin" },
-        { "name": "Jetpack Compose", "monogram": "JC" },
-        { "name": "Swift" },
-        { "name": "SwiftUI", "monogram": "SU" },
-        { "name": "Flutter" },
+        { "name": "Android SDK", "monogram": "AS" },
         { "name": "React Native", "monogram": "RN" }
       ]
     },
     {
-      "id": "frontend",
-      "title": "Frontend",
+      "id": "languages",
+      "title": "Languages",
       "technologies": [
-        { "name": "Next.js", "description": "React framework for modern applications." },
-        { "name": "React" },
-        { "name": "TypeScript", "monogram": "TS" },
-        { "name": "Tailwind CSS", "monogram": "TW" }
+        { "name": "Dart" },
+        { "name": "Kotlin" },
+        { "name": "Java" },
+        { "name": "Python" },
+        { "name": "JavaScript", "monogram": "JS" }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State Management",
+      "technologies": [
+        { "name": "GetX" },
+        { "name": "Bloc" },
+        { "name": "Provider" }
       ]
     },
     {
       "id": "backend",
-      "title": "Backend",
+      "title": "Backend & Data",
       "technologies": [
-        { "name": "Node.js" },
-        { "name": "Express" },
-        { "name": "Python" },
-        { "name": "FastAPI", "monogram": "FA" },
-        { "name": "Firebase" }
+        { "name": "REST APIs", "monogram": "RA" },
+        { "name": "Firebase" },
+        { "name": "Firestore", "monogram": "FS" },
+        { "name": "Supabase", "monogram": "SB" },
+        { "name": "MySQL", "monogram": "MY" }
       ]
     },
     {
-      "id": "ai",
-      "title": "AI & ML",
+      "id": "architecture",
+      "title": "Architecture",
       "technologies": [
-        { "name": "OpenAI API", "monogram": "OA" },
-        { "name": "Claude API", "monogram": "CA" },
-        { "name": "LangChain", "monogram": "LC" },
-        { "name": "Hugging Face", "monogram": "HF" },
-        { "name": "Vector DBs", "monogram": "VD" },
-        { "name": "On‑device ML", "monogram": "ML" }
-      ]
-    },
-    {
-      "id": "databases",
-      "title": "Databases",
-      "technologies": [
-        { "name": "PostgreSQL", "monogram": "PG" },
-        { "name": "MongoDB", "monogram": "MD" },
-        { "name": "SQLite", "monogram": "SL" },
-        { "name": "Room" }
-      ]
-    },
-    {
-      "id": "cloud",
-      "title": "Cloud & DevOps",
-      "technologies": [
-        { "name": "AWS" },
-        { "name": "Docker" },
-        { "name": "Vercel" },
-        { "name": "GitHub Actions", "monogram": "GA" },
-        { "name": "Fastlane" }
+        { "name": "Clean Architecture", "monogram": "CA" },
+        { "name": "MVVM", "monogram": "MV" }
       ]
     },
     {
       "id": "tools",
-      "title": "Tools & Platforms",
+      "title": "Tools & CI/CD",
       "technologies": [
-        { "name": "Android Studio", "monogram": "AS" },
-        { "name": "Xcode" },
-        { "name": "VS Code", "monogram": "VS" },
-        { "name": "Figma" },
+        { "name": "Git" },
+        { "name": "GitHub Actions", "monogram": "GA" },
         { "name": "Postman" },
-        { "name": "Git" }
+        { "name": "Basecamp" }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI-Assisted Development",
+      "technologies": [
+        { "name": "Claude" },
+        { "name": "GitHub Copilot", "monogram": "GC" },
+        { "name": "Cursor" },
+        { "name": "Google Antigravity", "monogram": "AG" },
+        { "name": "Replit" }
       ]
     }
   ]

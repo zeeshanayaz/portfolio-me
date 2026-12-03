@@ -1,11 +1,20 @@
 {
   "home": {
     "hero": {
-      "eyebrow": "Mobile · Web · AI Engineer",
-      "titleLines": ["Mobile & Full‑Stack", "Developer."],
-      "description": "I design and build native mobile apps, web platforms and AI‑powered products, from first sketch to store listing.",
-      "primaryCta": { "label": "Explore my work", "href": "/projects" },
-      "secondaryCta": { "label": "Contact me", "href": "/contact" }
+      "eyebrow": "Flutter · Kotlin · Android & iOS",
+      "titleLines": [
+        "Senior Mobile",
+        "App Developer."
+      ],
+      "description": "I build reliable, scalable Android and iOS apps with Flutter and Kotlin, from architecture to Play Store and App Store release.",
+      "primaryCta": {
+        "label": "Explore my work",
+        "href": "/projects"
+      },
+      "secondaryCta": {
+        "label": "Contact me",
+        "href": "/contact"
+      }
     },
     "domains": {
       "eyebrow": "What I build",
@@ -24,9 +33,16 @@
     "stack": {
       "eyebrow": "Technology",
       "title": "Tools I build with",
-      "description": "A modern toolkit for building fast native apps, scalable web platforms and intelligent features.",
+      "description": "The tools I use to build, test and ship mobile apps.",
       "linkLabel": "View all technologies",
-      "categories": ["mobile", "frontend", "backend", "databases", "ai", "cloud"]
+      "categories": [
+        "mobile",
+        "languages",
+        "state",
+        "backend",
+        "architecture",
+        "ai"
+      ]
     },
     "about": {
       "eyebrow": "About me",
@@ -38,9 +54,15 @@
       "linkLabel": "All articles"
     },
     "cta": {
-      "titleLines": ["Have an app idea?", "Let’s build it together."],
+      "titleLines": [
+        "Have an app idea?",
+        "Let’s build it together."
+      ],
       "description": "Mobile app, web platform or an AI feature for your product. Tell me what you need and I’ll reply within [48 hours].",
-      "button": { "label": "Start a project", "href": "/contact" }
+      "button": {
+        "label": "Start a project",
+        "href": "/contact"
+      }
     }
   },
   "work": {
@@ -49,18 +71,36 @@
     "description": "Mobile apps, web platforms, websites and AI products I’ve designed, built and shipped."
   },
   "about": {
-    "experience": { "eyebrow": "Experience", "title": "Where I’ve worked" },
-    "education": { "eyebrow": "Education", "title": "What I studied" },
-    "values": { "eyebrow": "Values", "title": "What I care about" },
-    "process": { "eyebrow": "How I work", "title": "From idea to store listing" },
-    "testimonials": { "eyebrow": "Kind words", "title": "What clients say" }
+    "experience": {
+      "eyebrow": "Experience",
+      "title": "Where I’ve worked"
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "What I studied"
+    },
+    "values": {
+      "eyebrow": "Values",
+      "title": "What I care about"
+    },
+    "process": {
+      "eyebrow": "How I work",
+      "title": "From idea to store listing"
+    },
+    "testimonials": {
+      "eyebrow": "Kind words",
+      "title": "What clients say"
+    }
   },
   "stack": {
     "eyebrow": "Technology",
     "title": "Tech Stack",
-    "description": "A modern toolkit for building fast native apps, scalable web platforms and intelligent features.",
+    "description": "The languages, frameworks and tools I use to build, test and ship mobile apps.",
     "footer": "Curious how these come together? See them in real projects.",
-    "footerCta": { "label": "Browse projects", "href": "/projects" }
+    "footerCta": {
+      "label": "Browse projects",
+      "href": "/projects"
+    }
   },
   "blog": {
     "eyebrow": "Insights",
@@ -69,17 +109,35 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "titleLines": ["Let’s Work", "Together"],
+    "titleLines": [
+      "Let’s Work",
+      "Together"
+    ],
     "description": "Have a project in mind? Tell me about it and I’ll get back to you within [48 hours].",
     "formLegend": "What are you building?",
     "successTitle": "Message sent.",
     "successText": "Thanks for reaching out. I’ll reply to your email within [48 hours].",
     "projectTypes": [
-      { "id": "mobile", "label": "Mobile App" },
-      { "id": "web", "label": "Web App" },
-      { "id": "website", "label": "Website" },
-      { "id": "ai", "label": "AI Integration" },
-      { "id": "other", "label": "Something else" }
+      {
+        "id": "mobile",
+        "label": "Mobile App"
+      },
+      {
+        "id": "web",
+        "label": "Web App"
+      },
+      {
+        "id": "website",
+        "label": "Website"
+      },
+      {
+        "id": "ai",
+        "label": "AI Integration"
+      },
+      {
+        "id": "other",
+        "label": "Something else"
+      }
     ]
   },
   "notFound": {

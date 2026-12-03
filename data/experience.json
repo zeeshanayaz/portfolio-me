@@ -1,31 +1,90 @@
 [
   {
-    "company": "[Company name]",
-    "position": "Senior Mobile Engineer",
-    "employmentType": "Full-time",
-    "location": "[City / Remote]",
-    "start": "2022-01",
-    "summary": "[What you own, the apps you ship and the impact in one or two lines.]",
+    "company": "HBox Digital",
+    "position": "Mobile Application Developer",
+    "start": "2026-10",
+    "summary": "[What you build at HBox Digital: the apps, platforms and your role on the team.]"
+  },
+  {
+    "company": "Al Musleh Foundation School",
+    "position": "Digital Development & IT Lead",
+    "employmentType": "Part-time",
+    "location": "Karachi, Pakistan",
+    "start": "2026-07",
+    "summary": "Leading the school’s website and mobile app, its digital platforms and IT operations.",
     "achievements": [
-      "[A concrete achievement]"
+      "Leading development of the school’s website and mobile app",
+      "Managing social media and digital platforms",
+      "Working with administration and management on technology and digital transformation initiatives"
     ]
   },
   {
-    "company": "[Company name]",
-    "position": "Mobile & Web Developer",
+    "company": "Genetech Solutions",
+    "position": "Software Developer (Tier III)",
     "employmentType": "Full-time",
-    "location": "[City / Remote]",
-    "start": "2019-01",
-    "end": "2022-01",
-    "summary": "[Key products, platforms and a highlight.]"
+    "location": "Karachi, Pakistan",
+    "start": "2025-01",
+    "end": "2026-04",
+    "summary": "Led development and release of 10+ Flutter and Kotlin apps across Android and iOS, owning each from architecture through Play Store and App Store launch.",
+    "achievements": [
+      "Improved app performance by 30% through optimized API integration and more efficient code",
+      "Cut post-release bugs by 50% by tightening testing and QA before release",
+      "Integrated REST APIs and Firebase services to power real-time features",
+      "Mentored junior developers on Flutter best practices and code quality",
+      "Brought AI-assisted development tools (Claude, GitHub Copilot, Cursor) into the team’s workflow"
+    ]
   },
   {
-    "company": "[Company name]",
+    "company": "Genetech Solutions",
+    "position": "Software Developer (Tier II)",
+    "employmentType": "Full-time",
+    "location": "Karachi, Pakistan",
+    "start": "2023-10",
+    "end": "2025-01",
+    "summary": "Took Flutter and Kotlin apps from architecture to store release and partnered with UI/UX designers on responsive, user-friendly interfaces."
+  },
+  {
+    "company": "Genetech Solutions",
+    "position": "Software Developer (Tier I)",
+    "employmentType": "Full-time",
+    "location": "Karachi, Pakistan",
+    "start": "2023-05",
+    "end": "2023-10",
+    "summary": "Built UI components and integrated RESTful APIs across 7+ cross-platform apps, and supported releases to Google Play and the App Store."
+  },
+  {
+    "company": "Genetech Solutions",
+    "position": "Associate Software Developer",
+    "employmentType": "Full-time",
+    "location": "Karachi, Pakistan",
+    "start": "2021-04",
+    "end": "2023-04",
+    "summary": "Developed native Android apps in Kotlin and Java, then moved into Flutter for cross-platform delivery."
+  },
+  {
+    "company": "Minhasoft",
     "position": "Android Developer",
     "employmentType": "Full-time",
-    "location": "[City / Remote]",
-    "start": "2017-01",
-    "end": "2019-01",
-    "summary": "[Where you started and what you learned.]"
+    "location": "Karachi, Pakistan",
+    "start": "2019-09",
+    "end": "2021-04",
+    "summary": "Built Android apps in Kotlin and Java with XML-based UI, integrated push notifications, Crashlytics and analytics, and maintained apps on Google Play."
+  },
+  {
+    "company": "Axiom Enterprises",
+    "position": "Android Intern",
+    "employmentType": "Internship",
+    "location": "Karachi, Pakistan",
+    "start": "2019-02",
+    "end": "2019-08",
+    "summary": "Assisted with Android app development, UI and bug fixes while learning production practices."
+  },
+  {
+    "company": "Al Musleh Foundation School",
+    "position": "Computer Science Teacher",
+    "location": "Karachi, Pakistan",
+    "start": "2013-03",
+    "end": "2019-12",
+    "summary": "Taught students computer fundamentals, internet basics and how computing technology is evolving."
   }
 ]

@@ -1,6 +1,6 @@
 [
-  { "value": "[08]+", "label": "Years building software", "shortLabel": "Years building" },
-  { "value": "[50]+", "label": "Projects shipped", "shortLabel": "Projects shipped" },
-  { "value": "[20]+", "label": "Apps live on the stores", "shortLabel": "Apps on stores" },
-  { "value": "04", "label": "Domains: mobile, web, sites, AI", "shortLabel": "Domains" }
+  { "value": "6+", "label": "Years building mobile apps", "shortLabel": "Years building" },
+  { "value": "15+", "label": "Apps live on the stores", "shortLabel": "Apps on stores" },
+  { "value": "4.5+", "label": "Average store rating", "shortLabel": "Avg. rating" },
+  { "value": "10+", "label": "Apps led from architecture to launch", "shortLabel": "Apps led" }
 ]
