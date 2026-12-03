@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 import { getBlogPosts, getProjects, getSite } from "@/lib/data";
 import { absoluteUrl } from "@/lib/format";
 
+/** Generated once at build time (static export to GitHub Pages). */
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const { url } = getSite();
   const pages = ["/", "/projects", "/about", "/stack", "/blog", "/contact"].map((path) => ({

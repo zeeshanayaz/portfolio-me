@@ -5,9 +5,6 @@ import { Footer } from "@/components/layout/Footer";
 import { getSite } from "@/lib/data";
 import "./globals.css";
 
-/** Every route is prerendered from local JSON; fail the build if one stops being static. */
-export const ensureStatic = "navigation";
-
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 

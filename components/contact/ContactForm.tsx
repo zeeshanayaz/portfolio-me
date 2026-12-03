@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { ArrowUpRight, Check, LoaderCircle } from "lucide-react";
-import { sendContactMessage } from "@/app/contact/actions";
 import { contactSchema, type ContactInput } from "@/lib/contact-schema";
 import { cn } from "@/lib/utils";
 
@@ -13,6 +12,8 @@ interface ContactFormProps {
   projectTypes: { id: string; label: string }[];
   successTitle: string;
   successText: string;
+  /** Shown in the "not connected" message, since a static site cannot send the form. */
+  email: string;
 }
 
 const field =
@@ -21,11 +22,12 @@ const label = "flex flex-col gap-1.5 text-[13px] text-secondary";
 const errorText = "text-[13px] text-red-700 dark:text-red-400";
 
 /**
- * Contact form (Contact.dc.html): validated in the browser with the same zod
- * schema the server action uses. Success is shown only after the server
- * confirms delivery.
+ * Contact form (Contact.dc.html), validated in the browser with zod.
+ * The site is a static export (GitHub Pages), so there is no server to deliver
+ * the message yet: submitting shows a "not connected" message with the email
+ * address. Never fake success. Hook up a form service here to enable sending.
  */
-export function ContactForm({ legend, projectTypes, successTitle, successText }: ContactFormProps) {
+export function ContactForm({ legend, projectTypes, successTitle, successText, email }: ContactFormProps) {
   const [sent, setSent] = useState(false);
   const [serverError, setServerError] = useState<string>();
   const startedAt = useRef(0);
@@ -43,8 +45,6 @@ export function ContactForm({ legend, projectTypes, successTitle, successText }:
     handleSubmit,
     setValue,
     control,
-    reset,
-    setError,
     formState: { errors, isSubmitting },
   } = useForm<ContactInput>({
     resolver: zodResolver(contactSchema),
@@ -54,18 +54,9 @@ export function ContactForm({ legend, projectTypes, successTitle, successText }:
 
   // handleSubmit is called inside the event handler so refs and timing are read only on submit.
   const onSubmit = (event: React.FormEvent<HTMLFormElement>) =>
-    handleSubmit(async (values) => {
+    handleSubmit(async () => {
     setServerError(undefined);
-    const result = await sendContactMessage({ ...values, elapsedMs: Math.round(performance.now() - startedAt.current) });
-    if (result.status === "success") {
-      setSent(true);
-      reset();
-      return;
-    }
-    for (const [key, message] of Object.entries(result.fieldErrors ?? {})) {
-      setError(key as keyof ContactInput, { message });
-    }
-    setServerError(result.message);
+    setServerError(`The contact form isn’t connected yet. Please email ${email} directly.`);
     })(event);
 
   if (sent) {

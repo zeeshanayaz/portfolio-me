@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/shared/Image";
 import { ButtonLink } from "@/components/shared/ButtonLink";
 import { LINK_ORDER, PROJECT_LINKS } from "@/lib/links";
 import type { Project } from "@/lib/types";

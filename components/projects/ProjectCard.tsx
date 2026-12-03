@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/shared/Image";
 import Link from "next/link";
 import { Icon } from "@/components/shared/Icon";
 import { Tag } from "@/components/shared/Tag";

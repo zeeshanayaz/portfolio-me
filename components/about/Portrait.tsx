@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/shared/Image";
 import type { ImageAsset } from "@/lib/types";
 import { cn } from "@/lib/utils";
 

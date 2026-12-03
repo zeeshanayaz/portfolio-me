@@ -1,8 +1,8 @@
 # Portfolio
 
-A personal developer portfolio for a mobile & full-stack developer: home, work (filterable), project case studies, about, tech stack, blog and contact. Built with Next.js 16 (App Router, Cache Components), React 19, TypeScript and Tailwind CSS v4. The visual design lives in [`design-guide/`](design-guide/README.md).
+A personal developer portfolio for a mobile & full-stack developer: home, work (filterable), project case studies, about, tech stack, blog and contact. Built with Next.js 16 (App Router, static export), React 19, TypeScript and Tailwind CSS v4. The visual design lives in [`design-guide/`](design-guide/README.md).
 
-Every page is prerendered at build time from local JSON and Markdown. No database or CMS.
+Every page is prerendered at build time from local JSON and Markdown into a static site (`out/`), published to GitHub Pages at https://zeeshanayaz.github.io/portfolio-me. No server, database or CMS.
 
 ## Getting started
 
@@ -14,8 +14,7 @@ npm run dev        # http://localhost:3000
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Dev server (Turbopack) |
-| `npm run build` | Production build. Also type-checks and fails if any page stops being static |
-| `npm run start` | Serve the production build |
+| `npm run build` | Static export to `out/` (also type-checks), then `scripts/flatten-prefetch.mjs` |
 | `npm run lint` | ESLint |
 
 ## Editing content
@@ -59,31 +58,25 @@ The repo ships with sample content so every page renders. Anything in `[brackets
 - **Projects** Pulse, Forma, Atlas, Echo, Harbor & Co. and Ledger are samples. Their `results`, store links and the screenshots in `public/projects/pulse/` (labelled "PLACEHOLDER SCREEN") are not real.
 - **Stats, experience, education, location, response time**: bracketed placeholders.
 - **Blog posts** are marked "Sample article" at the top.
-- **`site.json` `url`** is `https://example.com`. Set your real domain: canonical URLs, the sitemap and Open Graph tags depend on it.
+- **`site.json` `url`** is the GitHub Pages address, base path included. Canonical URLs, the sitemap and Open Graph tags depend on it; change it if you move to a custom domain.
 - **`site.json` `email`** and **`social-links.json`** URLs.
 - **Resume**: `public/resume/resume.pdf` is a one-page placeholder.
 - **Portrait**: add `photo` to `about.json` (a black-and-white image in `public/`) to replace the silhouette.
 
 ## Contact form
 
-The form validates on the client and again on the server (zod), with a honeypot field and a minimum fill time against spam. It never fakes success: until a provider is configured, it shows a "not connected yet" message with your email address.
-
-Copy `.env.example` to `.env.local` and choose one option:
-
-- **Resend**: `CONTACT_PROVIDER=resend`, `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` (on a verified domain).
-- **Webhook**: `CONTACT_PROVIDER=webhook`, `CONTACT_WEBHOOK_URL`. Receives the message as JSON (Formspree, Zapier, Make…).
-
-Set the same variables in your hosting provider's environment settings.
+The form validates in the browser (zod). GitHub Pages has no server, so it cannot send messages yet: on submit it shows a "not connected yet" message with your email address. It never fakes success. To enable sending, post the form from `components/contact/ContactForm.tsx` to a browser-friendly form service (Formspree, Web3Forms…).
 
 ## Deploying
 
-Any Node.js host that runs `next start` works. On Vercel: import the repo, add the contact environment variables, deploy. Before the first deploy, set `url` in `data/site.json` to the production domain.
+Pushing to `main` runs `.github/workflows/deploy-pages.yml`, which builds with `PAGES_BASE_PATH=/portfolio-me` and publishes `out/` to GitHub Pages. One-time setup: in the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+
+Because the site lives under `/portfolio-me`, local files in `public/` must be referenced through `assetPath()` (`lib/format.ts`) or the `Image` wrapper in `components/shared/Image.tsx`; `<Link>` and metadata URLs add the base path themselves. To check the Pages build locally, run `PAGES_BASE_PATH=/portfolio-me npm run build` (in PowerShell: `$env:PAGES_BASE_PATH='/portfolio-me'; npm run build`) and serve the parent of a `portfolio-me/` copy of `out/`.
 
 ## Project structure
 
 ```text
 app/                 routes, metadata, sitemap.ts, robots.ts, OG images
-  contact/actions.ts server action for the contact form
 components/
   layout/            header, mobile menu, footer
   home/              home-page sections
@@ -92,7 +85,8 @@ components/
 content/blog/        Markdown article bodies
 data/                all site content (JSON)
 lib/                 types, data loaders, blog renderer, link map, contact schema
-proxy.ts             returns a real 404 for unknown project/blog slugs
+scripts/             post-build fix for the static export (prefetch file names)
+.github/workflows/   GitHub Pages deploy
 public/              badges, resume, project images
 design-guide/        the approved design (reference only)
 ```

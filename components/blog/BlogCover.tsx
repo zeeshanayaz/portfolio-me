@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/shared/Image";
 import type { BlogPostMeta } from "@/lib/types";
 
 /** Drawn monochrome covers from Blog.dc.html, or the post's cover image when it has one. */

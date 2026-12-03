@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/shared/Image";
 import { Sparkles, ArrowUp } from "lucide-react";
 import { BrowserDots } from "@/components/projects/ProjectThumb";
 import type { ImageAsset, Project } from "@/lib/types";

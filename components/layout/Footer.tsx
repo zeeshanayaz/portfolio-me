@@ -1,14 +1,9 @@
 import Link from "next/link";
-import { cacheLife } from "next/cache";
 import { Icon } from "@/components/shared/Icon";
 import { getNavigation, getSite, getSocialLinks } from "@/lib/data";
 
-/** The year the site was built. Cached, so the page stays fully static. */
-async function CopyrightYear() {
-  "use cache";
-  cacheLife("days");
-  return <>{new Date().getFullYear()}</>;
-}
+/** The year the site was built (the page is a static export). */
+const BUILD_YEAR = new Date().getFullYear();
 
 const pill =
   "inline-flex h-10 items-center gap-2 rounded-full border border-neutral-800 px-3.5 text-[13px] text-neutral-50 transition-colors duration-200 hover:border-neutral-500 focus-visible:outline-neutral-50";
@@ -80,7 +75,7 @@ export function Footer() {
 
         <div className="flex flex-wrap justify-between gap-3 border-t border-neutral-800 pt-6 text-[13px] text-neutral-400">
           <span>
-            © <CopyrightYear /> {site.name}. All rights reserved.
+            © {BUILD_YEAR} {site.name}. All rights reserved.
           </span>
           <span>{site.footer.builtWith}</span>
         </div>

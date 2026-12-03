@@ -1,6 +1,5 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { cacheLife } from "next/cache";
 import { Marked, type Tokens } from "marked";
 import { getBlogPostMeta } from "@/lib/data";
 import type { BlogPost } from "@/lib/types";
@@ -19,12 +18,9 @@ export function slugify(text: string) {
 
 /**
  * Loads a post's markdown body from content/blog/<slug>.md and renders it to HTML.
- * The files are local and trusted. Cached so the build reads each file once.
+ * The files are local and trusted; this runs at build time only.
  */
 export async function getBlogPost(slug: string): Promise<BlogPost | undefined> {
-  "use cache";
-  cacheLife("max");
-
   const meta = getBlogPostMeta(slug);
   if (!meta) return undefined;
 

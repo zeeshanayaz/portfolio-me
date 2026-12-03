@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Icon, type IconName } from "@/components/shared/Icon";
+import { assetPath } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
 type Variant = "primary" | "secondary" | "outline" | "text";
@@ -68,7 +69,7 @@ export function ButtonLink({
     const newTab = href.startsWith("http");
     return (
       <a
-        href={href}
+        href={external ? href : assetPath(href)}
         className={classes}
         download={download || undefined}
         {...(newTab ? { target: "_blank", rel: "noopener noreferrer" } : {})}

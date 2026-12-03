@@ -61,7 +61,7 @@ export default function ContactPage() {
       </div>
 
       <div className="min-w-0 border-border lg:flex-[1.4_1_420px] lg:border-l lg:pl-[clamp(0px,3vw,48px)]">
-        <ContactForm legend={copy.formLegend} projectTypes={copy.projectTypes} successTitle={copy.successTitle} successText={copy.successText} />
+        <ContactForm legend={copy.formLegend} projectTypes={copy.projectTypes} successTitle={copy.successTitle} successText={copy.successText} email={site.email} />
       </div>
 
       <div className="hidden min-w-0 justify-center self-center xl:flex xl:flex-[1_1_280px]">

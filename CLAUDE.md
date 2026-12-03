@@ -12,8 +12,7 @@ Personal developer portfolio: home, work (`/projects`), case studies (`/projects
 
 ```bash
 npm run dev     # next dev (Turbopack)
-npm run build   # production build; also type-checks. Run it to verify changes
-npm run start   # serve the production build
+npm run build   # static export to out/ (also type-checks), then scripts/flatten-prefetch.mjs. Run it to verify changes
 npm run lint    # eslint (flat config: next core-web-vitals + typescript)
 npx eslint app/page.tsx   # lint a single file
 npx tsc --noEmit          # type-check without building
@@ -24,12 +23,13 @@ No test runner is set up. Verify visually: Chrome headless cannot go below 500px
 ## Stack and non-obvious config
 
 - **Next.js 16.5 / React 19.3, App Router, no `src/` dir.** This version differs from training data. Read the matching guide in `node_modules/next/dist/docs/app/` before using any Next API (see AGENTS.md).
-- **`cacheComponents: true` + `partialPrefetching: true`** in `next.config.ts`:
-  - Rendering is dynamic by default. Cache with the `use cache` directive (with `cacheLife`/`cacheTag`), not with old segment configs. Do not use `export const dynamic`, `revalidate`, `runtime` or `experimental_ppr`; they are removed or incompatible.
-  - To guarantee a route stays fully static, export `ensureStatic = 'navigation'` from its page/layout (Server Components only).
+- **Static export to GitHub Pages** (`output: 'export'` in `next.config.ts`), served at `https://zeeshanayaz.github.io/portfolio-me`. Read `node_modules/next/dist/docs/app/guides/static-exports.md`. There is no server at request time:
+  - No server actions, route handlers that read the request, `proxy.ts`, cookies/headers, rewrites/redirects or image optimization (`images.unoptimized: true`). Cache Components (`cacheComponents`, `use cache`, `ensureStatic`) cannot be used with export, so they are off.
+  - Dynamic routes need `generateStaticParams`. Metadata routes (`robots.ts`, `sitemap.ts`, `opengraph-image.tsx`) need `export const dynamic = "force-static"`.
   - `params` and `searchParams` are Promises: `const { slug } = await params`.
-  - Uncached request data (`cookies()`, `headers()`, `Date.now()`, `Math.random()`) must sit behind `<Suspense>` or the build fails with a "blocking prerender" error. The fix is in `node_modules/next/dist/docs/messages/`.
-  - Client state is kept across navigations (React `<Activity>`), so effects re-run when a route becomes visible again.
+  - **Base path**: `basePath` comes from `PAGES_BASE_PATH` (the deploy workflow sets `/portfolio-me`; empty locally). `<Link>` and metadata URLs add it automatically; files from `public/` do not. Use the `Image` wrapper in `components/shared/Image.tsx` (never import `next/image` directly) and `assetPath()` from `lib/format.ts` for plain `<a>` asset links. `trailingSlash: true` is on.
+  - `scripts/flatten-prefetch.mjs` runs after `next build` (npm `postbuild`): the export writes segment prefetch files nested (`__next.projects/$d$slug/__PAGE__.txt`) but the client requests flat dot-joined names, which 404 on a static host without it.
+  - Deploy: `.github/workflows/deploy-pages.yml` on push to `main` (repo Settings → Pages → Source: GitHub Actions).
 - **Tailwind CSS v4**, wired via the `@tailwindcss/turbopack` loader in `next.config.ts` (no PostCSS config, no `tailwind.config.js`). Theme tokens are declared in `app/globals.css` with `@theme inline`. Add colors and fonts there as CSS variables, not in a JS config.
 - Path alias `@/*` maps to the repo root (e.g. `@/data/projects.json`, `@/lib/data`).
 - Fonts: Geist and Geist Mono via `next/font/google`, exposed as `--font-geist-sans` / `--font-geist-mono` (`font-sans`, `font-mono`).
@@ -52,9 +52,9 @@ data/
 lib/
   types.ts           TypeScript types for every JSON file, the single source of truth for the shapes
   data.ts            typed loaders (getSite(), getProjects(), getProjectBySlug(), …) + build-time integrity checks
-  blog.ts            reads and renders Markdown (marked), headings for the TOC, reading time ('use cache')
+  blog.ts            reads and renders Markdown (marked), headings for the TOC, reading time (build time only)
   links.ts           project link key -> label / aria / badge or button style
-  contact-schema.ts  zod schema shared by ContactForm and the server action
+  contact-schema.ts  zod schema for ContactForm
 ```
 
 Rules:
@@ -71,12 +71,10 @@ See the `Project` type in `lib/types.ts`. Key points:
 - `links` keys are optional; render only present keys, mapped in `lib/links.ts`. Store links use the official badges in `public/badges/` (never restyle them).
 - External links: `target="_blank" rel="noopener noreferrer"` and an accessible name that says the destination.
 
-### Routing gotchas (Next 16.5 + Cache Components)
+### Routing gotchas (Next 16.5 static export)
 
-- Root layout exports `ensureStatic = 'navigation'`: every route must stay fully static.
-- Dynamic pages read `params` inside a `<Suspense>` child (`DetailSkeleton` fallback), otherwise instant-navigation validation errors. `generateStaticParams` alone does not fix that.
-- Because detail pages stream, `notFound()` there can only send a 200 + noindex; `proxy.ts` checks slugs first to return real 404s. Add new dynamic sections to its matcher.
-- The contact form uses a server action; delivery is configured by env vars (see `.env.example`). Never fake success.
+- Detail pages read `params` inside a `<Suspense>` child (`DetailSkeleton` fallback). Unknown slugs are not exported, so GitHub Pages serves `404.html` for them.
+- The contact form has no backend on GitHub Pages: on submit it shows a "not connected yet" message with the site email. Never fake success. To enable sending, post from `ContactForm` to a browser-side form service.
 
 ## UI guidelines
 
