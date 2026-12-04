@@ -194,7 +194,7 @@ function Grid({
         <div className="flex flex-col items-start gap-4 rounded-card border border-dashed border-border-strong p-10">
           <p className="text-xl font-semibold tracking-[-0.02em]">{emptyTitle}</p>
           <p className="text-[15px] text-muted">
-            {deferredQuery ? <>No results for “{query.trim()}”. Try another word or clear the filters.</> : "Try another filter."}
+            {deferredQuery ? <>No results for &quot;{query.trim()}&quot;. Try another word or clear the filters.</> : "Try another filter."}
           </p>
           <button
             type="button"

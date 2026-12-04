@@ -150,7 +150,7 @@ export default function AboutPage() {
               {testimonials.map((t) => (
                 <li key={t.name}>
                   <figure className="flex h-full flex-col gap-5 rounded-card border border-border p-7">
-                    <blockquote className="flex-1 text-lg leading-relaxed">“{t.quote}”</blockquote>
+                    <blockquote className="flex-1 text-lg leading-relaxed">&quot;{t.quote}&quot;</blockquote>
                     <figcaption className="text-sm text-muted">
                       <span className="font-semibold text-foreground">{t.name}</span> · {t.role}, {t.company}
                     </figcaption>

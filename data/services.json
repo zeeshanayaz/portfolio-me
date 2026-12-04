@@ -1,8 +1,8 @@
 [
   {
     "id": "mobile",
-    "title": "Mobile Apps",
-    "description": "Native and cross‑platform apps for iOS and Android, built for performance and polish.",
+    "title": "Mobile apps",
+    "description": "I build native apps in Kotlin and Swift and cross-platform apps in Flutter and React Native.",
     "shortDescription": "Native and cross‑platform apps for iOS and Android.",
     "icon": "smartphone",
     "technologies": ["Kotlin", "Swift", "Flutter", "React Native"],
@@ -10,8 +10,8 @@
   },
   {
     "id": "web",
-    "title": "Web Apps",
-    "description": "Dashboards, admin panels and SaaS products with clean, scalable architecture.",
+    "title": "Web apps",
+    "description": "I build dashboards, admin panels and SaaS products with Next.js, React and Node.js.",
     "shortDescription": "Dashboards, admin panels and SaaS products.",
     "icon": "monitor",
     "technologies": ["Next.js", "React", "Node.js"],
@@ -20,16 +20,16 @@
   {
     "id": "website",
     "title": "Websites",
-    "description": "Fast, SEO‑ready marketing and company sites that are easy to keep up to date.",
-    "shortDescription": "Fast, SEO‑ready marketing and company sites.",
+    "description": "I build marketing and company sites with SEO metadata and a CMS your team can edit.",
+    "shortDescription": "SEO-ready marketing and company sites.",
     "icon": "globe",
     "technologies": ["Next.js", "Tailwind", "CMS"],
     "features": ["Business websites", "Landing pages", "Headless CMS setups"]
   },
   {
     "id": "ai",
-    "title": "AI Integrations",
-    "description": "LLM features, assistants, RAG search and on‑device ML inside real products.",
+    "title": "AI integrations",
+    "description": "I add LLM features, assistants, RAG search and on-device ML to existing apps.",
     "shortDescription": "LLM features, assistants and RAG search.",
     "icon": "sparkles",
     "technologies": ["OpenAI", "Claude", "LangChain"],

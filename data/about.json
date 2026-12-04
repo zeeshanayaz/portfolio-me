@@ -2,38 +2,38 @@
   "fullName": "Muhammad Zeeshan",
   "title": "Senior Mobile App Developer",
   "eyebrow": "Get to know me",
-  "heading": "About Me",
-  "shortBio": "I’m a mobile app developer with 6+ years building native and cross-platform apps with Flutter and Kotlin that are reliable, scalable and easy to maintain. I’ve taken 15+ apps from architecture to Play Store and App Store release.",
+  "heading": "About me",
+  "shortBio": "I'm a mobile app developer with 6+ years of experience. I build native Android apps in Kotlin and cross-platform apps in Flutter. 15+ of my apps are live on Google Play and the App Store.",
   "bio": [
-    "I’m based in Karachi, Pakistan. I specialize in Clean Architecture, performance and smooth UX, and I enjoy turning complex requirements into practical product features. I’m comfortable owning a feature end to end and mentoring junior developers along the way."
+    "I'm based in Karachi, Pakistan. I structure apps with Clean Architecture and MVVM and profile them for performance. I own features from requirements to release, and I mentor junior developers."
   ],
   "experienceSummary": "6+ years",
   "highlights": [
     "6+ years shipping Android and iOS apps",
     "15+ apps published with a 4.5+ average rating",
     "Flutter and native Kotlin, Clean Architecture and MVVM",
-    "AI-assisted development with Claude, Copilot and Cursor"
+    "AI-assisted development with Claude, GitHub Copilot and Cursor"
   ],
   "values": [
     {
       "title": "Clean code",
-      "description": "Readable, tested code that the next developer can change with confidence."
+      "description": "I write readable, tested code that the next developer can change without breaking it."
     },
     {
       "title": "Scalable architecture",
-      "description": "Structures that hold up as the product, the team and the traffic grow."
+      "description": "I split apps into layers, so a new feature or a new developer doesn't force a rewrite."
     },
     {
       "title": "User‑focused",
-      "description": "Every decision starts with the people who will use the product."
+      "description": "I base design and code decisions on the people who use the app."
     },
     {
       "title": "Problem‑solving",
-      "description": "Find the real problem first, then the simplest thing that solves it."
+      "description": "I find the real problem first, then build the simplest fix."
     },
     {
       "title": "Continuous learning",
-      "description": "New platforms and models ship every month. Staying curious is part of the job."
+      "description": "New frameworks and AI models ship every month, so I keep learning."
     }
   ],
   "interests": [

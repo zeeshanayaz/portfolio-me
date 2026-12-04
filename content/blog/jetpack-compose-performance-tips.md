@@ -1,6 +1,6 @@
 > **Sample article.** Replace this file with your own writing. Metadata lives in `data/blog.json`.
 
-Compose is fast by default, but a few patterns quietly multiply recompositions. These are the fixes that made the biggest difference in real screens.
+Compose is fast by default, but a few patterns cause extra recompositions. These are the fixes that made the biggest difference in real screens.
 
 ## Make parameters stable
 

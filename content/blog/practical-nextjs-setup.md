@@ -23,7 +23,7 @@ Render on the server and add `"use client"` only to the smallest piece that need
 
 ## Keep pages static
 
-Content that changes when you deploy should be prerendered. Reach for request-time rendering only when a page truly depends on the request.
+Content that changes when you deploy should be prerendered. Reach for request-time rendering only when a page depends on the request.
 
 ## Automate the checks
 

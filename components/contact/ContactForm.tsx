@@ -56,7 +56,7 @@ export function ContactForm({ legend, projectTypes, successTitle, successText, e
   const onSubmit = (event: React.FormEvent<HTMLFormElement>) =>
     handleSubmit(async () => {
     setServerError(undefined);
-    setServerError(`The contact form isn’t connected yet. Please email ${email} directly.`);
+    setServerError(`The contact form isn't connected yet. Please email ${email} directly.`);
     })(event);
 
   if (sent) {

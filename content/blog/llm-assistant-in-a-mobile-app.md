@@ -1,6 +1,6 @@
 > **Sample article.** Replace this file with your own writing. Metadata lives in `data/blog.json`.
 
-Adding an assistant to an app that already has users is different from building a chatbot demo. The app has auth, offline states, analytics and a release cycle measured in store reviews. This note covers the decisions that matter most.
+Adding an assistant to an app that already has users is different from building a chatbot demo. The app has auth, offline states, analytics and a release cycle measured in store reviews. This note covers four decisions: where the model call lives, how to stream answers, how to handle failure and how to roll out.
 
 ## Keep the model call on your server
 

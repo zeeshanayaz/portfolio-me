@@ -11,11 +11,11 @@
     "employmentType": "Part-time",
     "location": "Karachi, Pakistan",
     "start": "2026-07",
-    "summary": "Leading the school’s website and mobile app, its digital platforms and IT operations.",
+    "summary": "Leading the school's website and mobile app, its digital platforms and IT operations.",
     "achievements": [
-      "Leading development of the school’s website and mobile app",
+      "Leading development of the school's website and mobile app",
       "Managing social media and digital platforms",
-      "Working with administration and management on technology and digital transformation initiatives"
+      "Working with the school's administration on technology projects"
     ]
   },
   {
@@ -25,13 +25,13 @@
     "location": "Karachi, Pakistan",
     "start": "2025-01",
     "end": "2026-04",
-    "summary": "Led development and release of 10+ Flutter and Kotlin apps across Android and iOS, owning each from architecture through Play Store and App Store launch.",
+    "summary": "Led development and release of 10+ Flutter and Kotlin apps for Android and iOS. Owned each app from architecture to launch on Google Play and the App Store.",
     "achievements": [
       "Improved app performance by 30% through optimized API integration and more efficient code",
       "Cut post-release bugs by 50% by tightening testing and QA before release",
-      "Integrated REST APIs and Firebase services to power real-time features",
+      "Integrated REST APIs and Firebase services for real-time features",
       "Mentored junior developers on Flutter best practices and code quality",
-      "Brought AI-assisted development tools (Claude, GitHub Copilot, Cursor) into the team’s workflow"
+      "Brought AI-assisted development tools (Claude, GitHub Copilot, Cursor) into the team's workflow"
     ]
   },
   {
@@ -41,7 +41,7 @@
     "location": "Karachi, Pakistan",
     "start": "2023-10",
     "end": "2025-01",
-    "summary": "Took Flutter and Kotlin apps from architecture to store release and partnered with UI/UX designers on responsive, user-friendly interfaces."
+    "summary": "Took Flutter and Kotlin apps from architecture to store release and worked with UI/UX designers on responsive interfaces."
   },
   {
     "company": "Genetech Solutions",
@@ -77,7 +77,7 @@
     "location": "Karachi, Pakistan",
     "start": "2019-02",
     "end": "2019-08",
-    "summary": "Assisted with Android app development, UI and bug fixes while learning production practices."
+    "summary": "Worked on Android app features, UI and bug fixes."
   },
   {
     "company": "Al Musleh Foundation School",

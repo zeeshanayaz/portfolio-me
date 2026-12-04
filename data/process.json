@@ -1,6 +1,6 @@
 [
-  { "step": "01", "title": "Discover", "description": "Understand the users, the goal and the constraints before writing code." },
-  { "step": "02", "title": "Design & plan", "description": "Flows, architecture and a release plan everyone agrees on." },
-  { "step": "03", "title": "Build", "description": "Short cycles with weekly builds you can install and test." },
-  { "step": "04", "title": "Ship & grow", "description": "Store release, analytics and iteration after launch." }
+  { "step": "01", "title": "Discover", "description": "I learn who the users are, what the goal is and what limits the project has before I write code." },
+  { "step": "02", "title": "Design & plan", "description": "We agree on the user flows, the architecture and a release plan." },
+  { "step": "03", "title": "Build", "description": "I work in short cycles and send you a build to install and test every week." },
+  { "step": "04", "title": "Ship & grow", "description": "I release the app to the stores, set up analytics and keep improving it after launch." }
 ]

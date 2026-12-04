@@ -6,7 +6,7 @@
     { "label": "Blog", "href": "/blog" },
     { "label": "Contact", "href": "/contact" }
   ],
-  "cta": { "label": "Let’s Talk", "href": "/contact" },
+  "cta": { "label": "Let's talk", "href": "/contact" },
   "footer": [
     {
       "title": "Navigate",
@@ -21,10 +21,10 @@
     {
       "title": "Work",
       "links": [
-        { "label": "Mobile Apps", "href": "/projects?category=mobile" },
-        { "label": "Web Apps", "href": "/projects?category=web" },
+        { "label": "Mobile apps", "href": "/projects?category=mobile" },
+        { "label": "Web apps", "href": "/projects?category=web" },
         { "label": "Websites", "href": "/projects?category=website" },
-        { "label": "AI Projects", "href": "/projects?category=ai" }
+        { "label": "AI projects", "href": "/projects?category=ai" }
       ]
     }
   ],

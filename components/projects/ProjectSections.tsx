@@ -155,7 +155,7 @@ export function Architecture({ project }: { project: Project }) {
         <div className="flex flex-col gap-3 md:flex-[1_1_280px]">
           <Eyebrow>Architecture</Eyebrow>
           <h2 id="arch-title" className="text-h2-sm font-bold">
-            How it’s built
+            How it&apos;s built
           </h2>
         </div>
         <div className="flex flex-col gap-6 md:flex-[2_1_520px]">
@@ -221,7 +221,7 @@ export function NextProject({ project }: { project?: Project }) {
             <Eyebrow>Next project</Eyebrow>
             <span className="text-next font-bold">
               {project.title}
-              <span className="hidden sm:inline"> — {project.kind.split(" · ")[0]}</span>
+              <span className="hidden sm:inline"> · {project.kind.split(" · ")[0]}</span>
             </span>
           </span>
           <span className="inline-flex size-13 shrink-0 items-center justify-center rounded-full bg-foreground text-background transition-transform duration-250 motion-safe:group-hover:translate-x-1.5 md:size-16">

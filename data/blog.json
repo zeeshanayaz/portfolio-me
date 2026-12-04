@@ -1,7 +1,7 @@
 {
   "categories": [
-    { "id": "web", "label": "Web Development", "short": "Web" },
-    { "id": "mobile", "label": "Mobile Development", "short": "Mobile" },
+    { "id": "web", "label": "Web development", "short": "Web" },
+    { "id": "mobile", "label": "Mobile development", "short": "Mobile" },
     { "id": "ai", "label": "AI", "short": "AI" },
     { "id": "programming", "label": "Programming", "short": "Programming" },
     { "id": "tutorials", "label": "Tutorials", "short": "Tutorials" }

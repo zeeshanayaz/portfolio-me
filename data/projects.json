@@ -1,7 +1,7 @@
 {
   "categories": [
-    { "id": "mobile", "label": "Mobile Apps", "short": "Mobile" },
-    { "id": "web", "label": "Web Apps", "short": "Web" },
+    { "id": "mobile", "label": "Mobile apps", "short": "Mobile" },
+    { "id": "web", "label": "Web apps", "short": "Web" },
     { "id": "website", "label": "Websites", "short": "Websites" },
     { "id": "ai", "label": "AI", "short": "AI" }
   ],
@@ -17,7 +17,7 @@
       "year": "2025",
       "visual": "phone",
       "summary": "A fitness companion that helps people build healthy habits and track progress.",
-      "description": "A mobile app that helps people build healthy habits, track progress and stay motivated with personalized insights.",
+      "description": "A mobile app for building habits and tracking progress, with reminders, weekly charts and AI-generated tips.",
       "projectType": "Sample project",
       "role": "Lead Mobile Developer",
       "platforms": ["iOS", "Android"],
@@ -76,7 +76,7 @@
       "year": "2025",
       "visual": "laptop",
       "summary": "A business analytics platform with real‑time dashboards and team reports.",
-      "description": "A SaaS platform that turns a company’s sales and operations data into live dashboards, scheduled reports and alerts the whole team can read.",
+      "description": "A SaaS platform that turns a company's sales and operations data into live dashboards, scheduled reports and alerts the whole team can read.",
       "projectType": "Sample project",
       "role": "Full‑stack Developer",
       "platforms": ["Web"],
@@ -87,7 +87,7 @@
         { "title": "Role‑based access", "description": "Admins, editors and viewers per workspace." },
         { "title": "CSV and API imports", "description": "Bring data in from spreadsheets or other tools." }
       ],
-      "challenge": "[What problem the team had, and why spreadsheets and existing tools weren’t enough.]",
+      "challenge": "[What problem the team had, and why spreadsheets and existing tools weren't enough.]",
       "solution": "[Architecture, data model, the hardest technical decision and how the product reached users.]",
       "steps": [
         { "title": "Connect", "description": "Import from CSV, a database or a REST API." },
@@ -116,8 +116,8 @@
       "featured": true,
       "year": "2025",
       "visual": "ai",
-      "summary": "An assistant that searches, analyzes and summarizes a company’s documents.",
-      "description": "Ask questions in plain language and get cited answers from a company’s own documents, wikis and tickets.",
+      "summary": "An assistant that answers questions from a company's documents, with citations.",
+      "description": "Ask questions in plain language and get cited answers from a company's own documents, wikis and tickets.",
       "projectType": "Sample project",
       "role": "Full‑stack & AI Engineer",
       "platforms": ["Web", "Slack bot"],
@@ -128,7 +128,7 @@
         { "title": "Slack bot", "description": "Ask questions without leaving the team chat." },
         { "title": "Answer quality dashboard", "description": "Track accuracy and gaps over time." }
       ],
-      "challenge": "[What problem the team had, and why search alone wasn’t enough.]",
+      "challenge": "[What problem the team had, and why search alone wasn't enough.]",
       "solution": "[Architecture, model choice, evaluation and guardrails, and how it reached users.]",
       "steps": [
         { "title": "Ingest", "description": "PDFs, Notion, Drive and tickets synced on a schedule." },
@@ -161,13 +161,13 @@
     {
       "slug": "echo",
       "title": "Echo",
-      "subtitle": "Voice notes that summarize themselves",
+      "subtitle": "On-device voice notes with summaries",
       "type": "mobile",
       "categories": ["mobile", "ai"],
       "kind": "Mobile App · AI",
       "year": "2024",
       "visual": "voice",
-      "summary": "Voice notes that transcribe and summarize themselves, on device.",
+      "summary": "A voice-notes app that transcribes and summarizes recordings on the device.",
       "description": "A voice‑notes app that records, transcribes and summarizes on the device, so notes stay private and work offline.",
       "projectType": "Sample project",
       "role": "Mobile & AI Developer",
@@ -200,7 +200,7 @@
       "kind": "Website · Marketing",
       "year": "2024",
       "visual": "browser",
-      "summary": "A fast, SEO‑ready company site with a CMS the team edits themselves.",
+      "summary": "A company site with SEO metadata and a CMS the team edits.",
       "description": "A marketing site with a headless CMS, so the team can publish pages and case studies without waiting on a developer.",
       "projectType": "Sample project",
       "role": "Web Developer",
@@ -209,7 +209,7 @@
       "features": [
         { "title": "Editable page builder", "description": "Reusable blocks the team arranges in the CMS." },
         { "title": "SEO‑ready", "description": "Metadata, sitemap and structured data from content." },
-        { "title": "Fast everywhere", "description": "Static pages served from the edge." }
+        { "title": "Static hosting", "description": "Pages are prerendered and served from a CDN." }
       ],
       "challenge": "[What the old site made hard, and what the team needed.]",
       "solution": "[How the site and CMS were structured, and how it launched.]",

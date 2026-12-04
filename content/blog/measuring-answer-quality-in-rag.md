@@ -20,4 +20,4 @@ Run the set on every prompt or model change and once a week regardless. Plot the
 
 ## Keep a human in the loop
 
-Grader models are useful but not perfect. Review a sample of their judgments each week and adjust the rubric when they disagree with you.
+Grader models make mistakes. Review a sample of their judgments each week and adjust the rubric when they disagree with you.

@@ -2,7 +2,7 @@ import { z } from "zod";
 
 /** Shared by the client form (instant feedback) and the server action (authoritative). */
 export const contactSchema = z.object({
-  projectType: z.string().min(1, "Choose what you’re building.").max(40),
+  projectType: z.string().min(1, "Choose what you're building.").max(40),
   name: z.string().trim().min(2, "Please enter your name.").max(100, "That name is too long."),
   email: z.email("Please enter a valid email address.").max(200),
   subject: z.string().trim().min(3, "Please add a short subject.").max(150, "Keep the subject under 150 characters."),

@@ -23,7 +23,7 @@
     },
     {
       "id": "state",
-      "title": "State Management",
+      "title": "State management",
       "technologies": [
         { "name": "GetX" },
         { "name": "Bloc" },
@@ -32,7 +32,7 @@
     },
     {
       "id": "backend",
-      "title": "Backend & Data",
+      "title": "Backend & data",
       "technologies": [
         { "name": "REST APIs", "monogram": "RA" },
         { "name": "Firebase" },
@@ -61,7 +61,7 @@
     },
     {
       "id": "ai",
-      "title": "AI-Assisted Development",
+      "title": "AI-assisted development",
       "technologies": [
         { "name": "Claude" },
         { "name": "GitHub Copilot", "monogram": "GC" },
