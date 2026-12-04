@@ -24,9 +24,12 @@ export function FeaturedProjects() {
           eyebrow={copy.eyebrow}
           title={copy.title}
           aside={
-            <ButtonLink href="/projects" variant="text" icon="arrow-right" className="hidden sm:inline-flex">
-              {copy.linkLabel}
-            </ButtonLink>
+            // Wrapped: cn() does not merge classes, so `hidden` on ButtonLink loses to its inline-flex.
+            <div className="hidden sm:block">
+              <ButtonLink href="/projects" variant="text" icon="arrow-right">
+                {copy.linkLabel}
+              </ButtonLink>
+            </div>
           }
         />
         <FilterGrid
@@ -41,9 +44,11 @@ export function FeaturedProjects() {
             node: <ProjectCard project={p} />,
           }))}
         />
-        <ButtonLink href="/projects" variant="secondary" icon="arrow-right" className="sm:hidden">
-          {copy.linkLabel}
-        </ButtonLink>
+        <div className="sm:hidden">
+          <ButtonLink href="/projects" variant="secondary" icon="arrow-right" className="w-full">
+            {copy.linkLabel}
+          </ButtonLink>
+        </div>
       </Container>
     </section>
   );

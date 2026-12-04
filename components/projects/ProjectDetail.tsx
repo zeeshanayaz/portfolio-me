@@ -1,5 +1,7 @@
 import { Code, Clock, Smartphone, Sparkles, User, CircleDot } from "lucide-react";
 import { Container } from "@/components/shared/Container";
+import { Icon } from "@/components/shared/Icon";
+import { cn } from "@/lib/utils";
 import { Eyebrow } from "@/components/shared/Eyebrow";
 import { ProjectGallery } from "@/components/projects/ProjectGallery";
 import { ProjectLinks } from "@/components/projects/ProjectLinks";
@@ -91,7 +93,13 @@ export function MobileProjectDetail({ project, related, next }: DetailProps) {
                   Inside the app
                 </h2>
               </div>
-              {project.screens.length > 4 && <span className="hidden text-sm text-muted md:block">Scroll to see more →</span>}
+              {/* Five 210px phones fit the 1200px page at xl, so the hint only shows when the strip overflows. */}
+              {project.screens.length > 4 && (
+                <span className={cn("hidden items-center gap-1.5 text-sm text-muted md:inline-flex", project.screens.length <= 5 && "xl:hidden")}>
+                  Scroll to see more
+                  <Icon name="arrow-right" size={14} />
+                </span>
+              )}
             </div>
             <ProjectGallery screens={project.screens} layout="phone" title={project.title} />
           </Container>

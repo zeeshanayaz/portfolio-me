@@ -1,4 +1,5 @@
 import { monogram } from "@/lib/format";
+import { cn } from "@/lib/utils";
 import type { TechnologyCategory } from "@/lib/types";
 
 /** A technology category card with monogram tiles (Stack.dc.html). */
@@ -31,7 +32,14 @@ export function TechGroup({
       </div>
       <ul className="grid grid-cols-2 gap-x-4 gap-y-3">
         {items.map((tech) => (
-          <li key={tech.name} className="flex items-center gap-2.5 text-sm text-primary-hover">
+          <li
+            key={tech.name}
+            className={cn(
+              "flex items-center gap-2.5 text-sm text-primary-hover",
+              // A note squeezed into a half-width cell wraps to five lines; give it the full row.
+              showDetails && (tech.level || tech.description) && "col-span-2",
+            )}
+          >
             <span
               aria-hidden="true"
               className="inline-flex size-7 shrink-0 items-center justify-center rounded-lg bg-surface font-mono text-[10px] font-medium text-secondary"

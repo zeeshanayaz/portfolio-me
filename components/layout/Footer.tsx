@@ -57,12 +57,12 @@ export function Footer() {
                 </ul>
               </div>
             ))}
-            <div className="flex flex-col gap-3.5">
+            <div className="col-span-full flex flex-col gap-3.5 sm:col-span-1">
               <h2 className="text-[15px] font-semibold">{nav.footerContact.title}</h2>
               <p className="text-sm leading-relaxed text-neutral-400">{site.availability.detail}</p>
               <Link
                 href={nav.footerContact.href}
-                className="group inline-flex h-11.5 items-center justify-between gap-2.5 rounded-button border border-neutral-800 pr-2 pl-4 text-sm transition-colors duration-200 hover:border-neutral-500 focus-visible:outline-neutral-50"
+                className="group inline-flex h-11.5 items-center justify-between gap-2.5 whitespace-nowrap rounded-button border border-neutral-800 pr-2 pl-4 text-sm transition-colors duration-200 hover:border-neutral-500 focus-visible:outline-neutral-50"
               >
                 {nav.footerContact.label}
                 <span className="inline-flex size-8 items-center justify-center rounded-[7px] bg-neutral-50 text-neutral-950">
