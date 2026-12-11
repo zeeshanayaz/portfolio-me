@@ -1,9 +1,19 @@
 [
   {
-    "company": "HBox Digital",
-    "position": "Mobile Application Developer",
-    "start": "2026-10",
-    "summary": "[What you build at HBox Digital: the apps, platforms and your role on the team.]"
+    "company": "Aga Khan Health Service Pakistan",
+    "position": "Software Developer",
+    "location": "Karachi, Pakistan",
+    "start": "2026-12",
+    "summary": "Contributing to the development, management and continuous improvement of software applications, with a focus on mobile application development and digital solutions.",
+    "achievements": [
+      "Developing, maintaining and enhancing mobile applications for reliable, scalable and user-friendly experiences",
+      "Maintaining existing applications for smooth functionality, performance and operational stability",
+      "Designing integrations that connect applications with internal systems and third-party services",
+      "Contributing to upcoming mobile applications from requirement analysis through implementation and deployment",
+      "Developing features, improving existing functionality and troubleshooting technical issues",
+      "Collaborating with cross-functional teams to deliver effective technical solutions",
+      "Exploring application modernization, automation and process optimization"
+    ]
   },
   {
     "company": "Al Musleh Foundation School",
@@ -11,12 +21,35 @@
     "employmentType": "Part-time",
     "location": "Karachi, Pakistan",
     "start": "2026-07",
-    "summary": "Leading the school's website and mobile app, its digital platforms and IT operations.",
+    "summary": "Leading the school's website and mobile app, digital platforms and IT operations.",
     "achievements": [
       "Leading development of the school's website and mobile app",
       "Managing social media and digital platforms",
-      "Working with the school's administration on technology projects"
+      "Handling IT-related operations",
+      "Supporting digital transformation",
+      "Working with administration and management on technology initiatives"
     ]
+  },
+  {
+    "company": "HBox Digital",
+    "position": "Mobile Application Developer (Flutter)",
+    "start": "2026-10",
+    "end": "2026-12",
+    "summary": "Developed cross-platform mobile applications in Flutter, with a focus on performance, scalability and user experience.",
+    "achievements": [
+      "Developed new applications and maintained and enhanced existing applications",
+      "Participated in client meetings and incorporated feedback into application improvements",
+      "Collaborated with UI/UX designers and QA engineers throughout the development lifecycle",
+      "Implemented features, fixed bugs and optimized application performance",
+      "Coordinated with departments to ensure smooth project execution and timely delivery"
+    ]
+  },
+  {
+    "company": "devncode",
+    "position": "Volunteer",
+    "location": "Karachi, Pakistan",
+    "start": "2018-01",
+    "summary": "Volunteering with the developer community."
   },
   {
     "company": "Genetech Solutions",
@@ -24,14 +57,15 @@
     "employmentType": "Full-time",
     "location": "Karachi, Pakistan",
     "start": "2025-01",
-    "end": "2026-04",
+    "end": "2026-05",
     "summary": "Led development and release of 10+ Flutter and Kotlin apps for Android and iOS. Owned each app from architecture to launch on Google Play and the App Store.",
     "achievements": [
       "Improved app performance by 30% through optimized API integration and more efficient code",
       "Cut post-release bugs by 50% by tightening testing and QA before release",
       "Integrated REST APIs and Firebase services for real-time features",
       "Mentored junior developers on Flutter best practices and code quality",
-      "Brought AI-assisted development tools (Claude, GitHub Copilot, Cursor) into the team's workflow"
+      "Brought AI-assisted development tools (Claude, GitHub Copilot, Cursor) into the team's workflow",
+      "Partnered with UI/UX designers to ship responsive, user-friendly interfaces"
     ]
   },
   {
@@ -41,7 +75,15 @@
     "location": "Karachi, Pakistan",
     "start": "2023-10",
     "end": "2025-01",
-    "summary": "Took Flutter and Kotlin apps from architecture to store release and worked with UI/UX designers on responsive interfaces."
+    "summary": "Led development and release of 10+ Flutter and Kotlin apps for Android and iOS, owning delivery from architecture through Play Store and App Store launch.",
+    "achievements": [
+      "Improved app performance by 30% through optimized API integration and more efficient coding practices",
+      "Cut post-release bugs by 50% by tightening testing and QA processes before release",
+      "Integrated REST APIs and Firebase services for real-time features and user engagement",
+      "Mentored junior developers on Flutter best practices and code quality",
+      "Brought AI-assisted development tools into the team's workflow",
+      "Partnered with UI/UX designers to deliver responsive, user-friendly interfaces"
+    ]
   },
   {
     "company": "Genetech Solutions",
@@ -50,7 +92,12 @@
     "location": "Karachi, Pakistan",
     "start": "2023-05",
     "end": "2023-10",
-    "summary": "Built UI components and integrated RESTful APIs across 7+ cross-platform apps, and supported releases to Google Play and the App Store."
+    "summary": "Built UI components and integrated RESTful APIs across 7+ cross-platform mobile applications.",
+    "achievements": [
+      "Worked with senior developers to deepen Flutter and native Android skills",
+      "Handled debugging, testing and optimization across application releases",
+      "Supported deployment to Google Play and the Apple App Store"
+    ]
   },
   {
     "company": "Genetech Solutions",
@@ -59,7 +106,11 @@
     "location": "Karachi, Pakistan",
     "start": "2021-04",
     "end": "2023-04",
-    "summary": "Developed native Android apps in Kotlin and Java, then moved into Flutter for cross-platform delivery."
+    "summary": "Developed native Android applications in Kotlin and Java, then transitioned into Flutter for cross-platform delivery.",
+    "achievements": [
+      "Integrated REST APIs and third-party services into production apps",
+      "Collaborated with cross-functional teams to plan and ship new features"
+    ]
   },
   {
     "company": "Minhasoft",
@@ -68,11 +119,16 @@
     "location": "Karachi, Pakistan",
     "start": "2019-09",
     "end": "2021-04",
-    "summary": "Built Android apps in Kotlin and Java with XML-based UI, integrated push notifications, Crashlytics and analytics, and maintained apps on Google Play."
+    "summary": "Built Android applications in Kotlin and Java with responsive XML-based UI.",
+    "achievements": [
+      "Integrated APIs and optimized app performance",
+      "Integrated push notifications, Crashlytics, analytics and Firebase services",
+      "Supported post-launch updates and maintenance on Google Play"
+    ]
   },
   {
     "company": "Axiom Enterprises",
-    "position": "Android Intern",
+    "position": "Android Internee",
     "employmentType": "Internship",
     "location": "Karachi, Pakistan",
     "start": "2019-02",

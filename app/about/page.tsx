@@ -95,6 +95,7 @@ export default function AboutPage() {
       {experience.length > 0 && (
         <SplitSection id="xp-title" eyebrow={copy.experience.eyebrow} title={copy.experience.title}>
           <Timeline
+            showMonth
             entries={experience.map((e) => ({
               start: e.start,
               end: e.end,

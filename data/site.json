@@ -19,7 +19,7 @@
   "resumeUrl": "/resume/resume.pdf",
   "footer": {
     "tagline": "I build Android and iOS apps and release them on Google Play and the App Store.",
-    "builtWith": "Built with Next.js & Tailwind CSS"
+    "builtWith": ""
   },
   "keywords": [
     "Flutter developer",

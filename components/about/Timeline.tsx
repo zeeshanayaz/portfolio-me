@@ -7,21 +7,30 @@ export interface TimelineEntry {
   points?: string[];
 }
 
+function formatMonthYear(value: string) {
+  const [year, month] = value.split("-").map(Number);
+  const monthName = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" })
+    .format(new Date(Date.UTC(year, month - 1)))
+    .toUpperCase();
+  return `${monthName}-${year}`;
+}
+
 /** Dated rows separated by hairlines ("Where I’ve worked" in About.dc.html). */
-export function Timeline({ entries }: { entries: TimelineEntry[] }) {
+export function Timeline({ entries, showMonth = false }: { entries: TimelineEntry[]; showMonth?: boolean }) {
   return (
     <ol className="flex flex-col">
       {entries.map((e, i) => (
         <li key={`${e.title}-${i}`} className="flex flex-col gap-2 border-t border-border py-7 sm:flex-row sm:gap-8">
           <span className="shrink-0 pt-1 font-mono text-[13px] text-subtle sm:w-37.5">
-            <time dateTime={e.start}>{e.start.slice(0, 4)}</time>
-            {/* A role that started and ended in the same year shows one year, not "2019 — 2019". */}
-            {e.end?.slice(0, 4) === e.start.slice(0, 4) ? null : (
+            <time dateTime={e.start}>{showMonth ? formatMonthYear(e.start) : e.start.slice(0, 4)}</time>
+            {showMonth || e.end?.slice(0, 4) !== e.start.slice(0, 4) ? (
               <>
                 {" — "}
-                {e.end ? <time dateTime={e.end}>{e.end.slice(0, 4)}</time> : "Present"}
+                {e.end ? (
+                  <time dateTime={e.end}>{showMonth ? formatMonthYear(e.end) : e.end.slice(0, 4)}</time>
+                ) : "Present"}
               </>
-            )}
+            ) : null}
           </span>
           <div className="flex flex-1 flex-col gap-2">
             <h3 className="text-xl font-semibold tracking-[-0.02em]">{e.title}</h3>
