@@ -10,7 +10,7 @@ const frame = "bg-neutral-950 shadow-device dark:ring-1 dark:ring-neutral-700";
 export function PhonePairMockup({ image }: { image?: ImageAsset }) {
   return (
     <div className="flex items-center" aria-hidden={image ? undefined : true}>
-      <div className={cn("hidden h-122 w-59 translate-x-7.5 translate-y-5 -rotate-6 rounded-[44px] p-2.25 sm:block", frame)}>
+      {/* <div className={cn("hidden h-122 w-59 translate-x-7.5 translate-y-5 -rotate-6 rounded-[44px] p-2.25 sm:block", frame)}>
         <div className="flex h-full w-full flex-col gap-3.5 rounded-[36px] bg-neutral-900 px-4.5 pt-10 pb-4.5 text-neutral-50">
           <div className="h-2.5 w-1/2 rounded-sm bg-neutral-500" />
           <div className="flex h-30 items-end gap-1.75">
@@ -27,7 +27,7 @@ export function PhonePairMockup({ image }: { image?: ImageAsset }) {
             <div className="h-3.5 w-1/2 rounded-sm bg-neutral-200" />
           </div>
         </div>
-      </div>
+      </div> */}
       <PhoneMockup image={image} className="relative z-[1] h-130 w-63" />
     </div>
   );

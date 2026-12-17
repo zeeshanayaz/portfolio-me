@@ -7,6 +7,186 @@
   ],
   "projects": [
     {
+      "slug": "taskwan",
+      "title": "TaskWan : Tasks & Team Planner",
+      "subtitle": "Tasks & Team Planner. Plan your day, track goals, and share tasks with your team in one simple app.",
+      "type": "mobile",
+      "categories": ["mobile"],
+      "kind": "Mobile App · Android · iOS",
+      "featured": true,
+      "year": "2026",
+      "visual": "phone",
+      "heroImage": {
+        "src": "/projects/taskwan/mockups/hero_image.jpg",
+        "alt": "Task Wan My Day screen showing priority projects with progress bars and today's tasks",
+        "width": 818,
+        "height": 1776
+      },
+      "thumbnail": {
+        "src": "/projects/taskwan/banner/feature_graphic.png",
+        "alt": "Task Wan My Day screen showing priority projects with progress bars and today's tasks"
+      },
+      "summary": "A simple to-do list and daily planner that breaks big projects into small, shareable steps for your team or family.",
+      "description": "Task Wan is a simple to-do list and task planner for your day, your goals and your team. Break big projects into small steps, plan daily routines, share tasks with teammates and watch progress fill in as you tick things off — big goals, small steps.",
+      "projectType": "Independent app",
+      "role": "Product Engineer · Mobile App Developer",
+      "status": "Available on Google Play · iOS coming soon",
+      "platforms": ["Android", "iOS"],
+      "tech": ["Firebase", "Cloud Firestore", "Firebase Auth", "Crashlytics", "App Check"],
+      "features": [
+        { "title": "Projects with subtasks", "description": "Turn a big job into a grouped task with its own checklist, and let the progress bar fill in as subtasks are completed." },
+        { "title": "Daily tasks, habits and routines", "description": "Plan one-off errands, short challenges or ongoing daily routines, with every day tracked on its own and streaks at a glance." },
+        { "title": "My Day across workspaces", "description": "See today's tasks and priority projects, with the days left on each, across your personal and shared workspaces." },
+        { "title": "Calendar and schedule", "description": "Swipe through dates to see what's due, spot busy days and add a task straight from the day you are looking at." },
+        { "title": "Shared workspaces", "description": "Create or join workspaces for a team, family, class project or client, next to your own personal space." },
+        { "title": "Assign work to the right person", "description": "Assign a whole project, a single task or only some subtasks. Each member sees what is theirs, with the context to get it done." },
+        { "title": "Comments, activity and notifications", "description": "Discuss tasks in comments, follow the activity history and get notified about assignments, comments and due dates." },
+        { "title": "Statistics and insights", "description": "A weekly chart of tasks completed and progress in every workspace keeps your momentum visible." },
+        { "title": "Clean, fast and one-handed", "description": "Swipe to complete, tap to open and add a task in seconds with quick add. Text stays readable at large font sizes." },
+        { "title": "Secure sign-in", "description": "Sign in with email and password, Google or Apple, manage your password and delete your account and data at any time." }
+      ],
+      "overview": "Task Wan sits between a simple checklist and a full project-management tool. It is built for freelancers, small teams, students and families who want grouped tasks, shared workspaces and a real progress bar without the setup and overhead of enterprise software.",
+      "challenge": "Most to-do apps are good at single tasks but can't show how far you are through a bigger project. Project management tools can, but they are too heavy for a freelancer, a family or a team of five. People needed something as easy as a checklist that could still handle real projects and shared work.",
+      "solution": "I designed and shipped Task Wan around grouped tasks: a project holds subtasks, each with its own due date and owner, and progress is earned from completed subtasks instead of a typed percentage. One-off, repeating and daily tasks are tracked day by day, while My Day and the calendar bring everything due across personal and shared workspaces into one view. Assignments, comments, activity and notifications keep small teams in sync, and Firebase Authentication, Cloud Firestore offline sync and App Check handle sign-in, data and app integrity.",
+      "results": [
+        { "value": "1+", "label": "Downloads on Google Play" },
+        { "value": "Free", "label": "No ads · personal and shared workspaces" },
+        { "value": "Dec 2026", "label": "Latest Play Store update" }
+      ],
+      "architecture": {
+        "frontend": "Flutter",
+        "backend": "Firebase Authentication, Cloud Firestore, Crashlytics and App Check",
+        "database": "Cloud Firestore in a multi-region US location, with an offline copy on device that syncs when back online",
+        "apis": "Google Sign-In, Google Play Integrity"
+      },
+      "screens": [
+        {
+          "caption": "My Day",
+          "image": { "src": "/projects/taskwan/mockups/01_home.png", "alt": "Task Wan home screen showing priority projects with progress bars and today's tasks", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Grouped task",
+          "image": { "src": "/projects/taskwan/mockups/02_group.png", "alt": "Task Wan grouped task with subtasks, owners and an automatically calculated progress bar", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Daily habit",
+          "image": { "src": "/projects/taskwan/mockups/03_daily.png", "alt": "Task Wan daily routine with the last seven days marked done and options to complete or skip today", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Calendar",
+          "image": { "src": "/projects/taskwan/mockups/04_calendar.png", "alt": "Task Wan calendar with a swipeable date strip and tasks due on each day", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Add task",
+          "image": { "src": "/projects/taskwan/mockups/05_add.png", "alt": "Task Wan add-task screen with individual or grouped type, icon, colour and priority options", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Statistics",
+          "image": { "src": "/projects/taskwan/mockups/06_stats.png", "alt": "Task Wan weekly statistics with tasks done, on-time rate, streak and a seven-day chart", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Notifications",
+          "image": { "src": "/projects/taskwan/mockups/07_notif.png", "alt": "Task Wan notifications for assignments, comments, completed tasks and due dates", "width": 818, "height": 1776 }
+        },
+        {
+          "caption": "Workspaces",
+          "image": { "src": "/projects/taskwan/mockups/08_profile.png", "alt": "Task Wan profile and workspaces showing personal, team and family spaces", "width": 818, "height": 1776 }
+        }
+      ],
+      "links": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.taskwan.app&utm_source=zeeshanayaz.github.io",
+        "website": "https://taskwan-app.web.app?utm_source=zeeshanayaz.github.io"
+      }
+    },
+    {
+      "slug": "write",
+      "title": "Write : Notes, Journal & Diary",
+      "subtitle": "Notes app & daily journal with diary lock, reminders, streaks and PDF export.",
+      "type": "mobile",
+      "categories": ["mobile"],
+      "kind": "Mobile App · Android · Web",
+      "featured": true,
+      "year": "2026",
+      "visual": "phone",
+      "heroImage": {
+        "src": "/projects/write/mockups/hero_image.png",
+        "alt": "Write notes app showing a private diary entry, formatting tools and a daily writing streak",
+        "width": 1170,
+        "height": 2532
+      },
+      "thumbnail": {
+        "src": "/projects/write/banner/feature_graphic.jpg",
+        "alt": "Write — notes, journal and diary app with private lock, writing streaks and PDF export"
+      },
+      "summary": "A notes app, notepad and daily journal in one, with a private diary, writing streaks and PDF export.",
+      "description": "Write is a simple notes app, notepad and daily journal in one. Take notes, keep a private diary, build a daily writing habit and export your notes to PDF, with everything synced across your devices.",
+      "projectType": "Independent app",
+      "role": "Product Engineer · Mobile App Developer",
+      "status": "Available on Google Play · Web app",
+      "platforms": ["Android", "Web"],
+      "tech": ["Flutter", "Firebase", "Cloud Firestore", "Firebase Auth", "AdMob"],
+      "features": [
+        { "title": "Daily journal habit", "description": "Set a daily word goal, grow a writing streak and see every day you wrote on a calendar heatmap, with a reminder at a time you choose." },
+        { "title": "A private diary", "description": "Lock the app with a fingerprint, face or PIN, lock individual notes and entries, and keep locked notes out of previews and search." },
+        { "title": "Rich note taking", "description": "Headings, bold, italic, underline and strikethrough, lists, checklists and quotes, with auto save, undo, redo and a live word count." },
+        { "title": "Organize at a glance", "description": "Pin important notes to the top, sort ideas with seven soft colors, search instantly and use a grid that adapts from phone to tablet." },
+        { "title": "Share notes with anyone", "description": "Invite people by email to read and edit together, share a read-only link, and see or remove who has access." },
+        { "title": "Read without distractions", "description": "A reading mode with Paper, Sepia and Night themes, serif or sans type, and adjustable text size and line height." },
+        { "title": "Polish as you write", "description": "Optional on-device suggestions catch repeated words, extra spaces, missing capitals and very long sentences without sending text anywhere." },
+        { "title": "Export notes to PDF", "description": "Export one note or all of them as PDF, Markdown or plain text, with print-ready paper size, margins, font size and line spacing." },
+        { "title": "Your notes, everywhere", "description": "Notes sync across Android and the web, keep working offline and pick up in light or dark mode when you are back online." },
+        { "title": "Privacy you can trust", "description": "No selling data and no ads while you write or read; export your notes or delete your account from inside the app." }
+      ],
+      "overview": "Write brings a notepad, a private diary and a daily journal together in one calm space. It is for people who want to capture quick notes, keep their journal private and build a regular writing habit without giving up formatting, sharing or a clean way to export their work.",
+      "challenge": "Note apps often stop at plain text, while journal apps rarely offer rich formatting, sharing or export. People also want their private writing to stay private, and their notes to be available on a phone and on the web without manually copying them across.",
+      "solution": "I built Write as one app for notes, diary and journal entries: rich formatting with auto save, daily word goals and streaks shown on a calendar heatmap, and biometric or PIN locks that also hide locked notes from previews and search. Notes sync between Android and the web with offline support, can be shared by email or read-only link, and export to print-ready PDF, Markdown or text. Writing suggestions run on the device, and ads never interrupt writing or reading.",
+      "results": [
+        { "value": "Free", "label": "Notes, journal & PDF export" },
+        { "value": "3", "label": "Reading themes: Paper, Sepia and Night" },
+        { "value": "7", "label": "Soft note colors to sort ideas at a glance" }
+      ],
+      "architecture": {
+        "frontend": "Flutter app for Android and the web, with a grid that adapts from phone to tablet",
+        "backend": "Firebase Authentication and Cloud Firestore for accounts, sync and sharing",
+        "database": "Cloud Firestore with an on-device offline copy that syncs when the connection returns",
+        "apis": "Biometric and PIN unlock, Android share sheet, PDF and Markdown export, AdMob"
+      },
+      "screens": [
+        {
+          "caption": "Your thoughts, beautifully organized",
+          "image": { "src": "/projects/write/mockups/01_organize.jpg", "alt": "Write app notes grid with pinned notes and soft colored note cards", "width": 1080, "height": 1920 }
+        },
+        {
+          "caption": "Write with rich formatting",
+          "image": { "src": "/projects/write/mockups/02_write.jpg", "alt": "Write app note editor showing headings, bold, italic, lists and a checklist", "width": 1080, "height": 1920 }
+        },
+        {
+          "caption": "Share notes with anyone",
+          "image": { "src": "/projects/write/mockups/03_share.jpg", "alt": "Write app sharing screen with an invited editor and a read-only link", "width": 1080, "height": 1920 }
+        },
+        {
+          "caption": "Read without distractions",
+          "image": { "src": "/projects/write/mockups/04_read.jpg", "alt": "Write app reading mode in Sepia theme with adjustable text size", "width": 1080, "height": 1920 }
+        },
+        {
+          "caption": "Polish as you write",
+          "image": { "src": "/projects/write/mockups/05_polish.jpg", "alt": "Write app writing suggestions flagging repeated words and extra spaces", "width": 1080, "height": 1920 }
+        },
+        {
+          "caption": "Export to PDF & Markdown",
+          "image": { "src": "/projects/write/mockups/06_export.jpg", "alt": "Write app export options for PDF and Markdown with paper size and margins", "width": 1080, "height": 1920 }
+        },
+        {
+          "caption": "Easy on the eyes, day and night",
+          "image": { "src": "/projects/write/mockups/07_dark.jpg", "alt": "Write app night theme with a dark note editor and reading view", "width": 1080, "height": 1920 }
+        }
+      ],
+      "links": {
+                "playStore": "https://play.google.com/store/apps/details?id=com.write.app&utm_source=zeeshanayaz.github.io",
+        "website": "https://write-note-app.web.app?utm_source=zeeshanayaz.github.io"
+      }
+    },
+    {
       "slug": "pulse",
       "title": "Pulse",
       "subtitle": "Fitness companion app",
